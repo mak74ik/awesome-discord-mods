@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;600;700&display=swap">
 <style>
 /* Spacing follows an 8px grid, 4px for small parts. Orange is for the active tab, the main button, focus and card corners. */
-:root{--bg:#121211;--card:#1a1a18;--field:#22221f;--line:#2c2c28;--ink:#eceae4;--dim:#8e8d85;--acc:#ff4d00;--ok:#23a55a;--warn:#f0b232;--bad:#f23f43;--snap:cubic-bezier(.22,1,.36,1);
+:root{--bg:#121211;--card:#1a1a18;--field:#22221f;--line:#2c2c28;--ink:#eceae4;--dim:#a3a29a;--acc:#ff4d00;--ok:#23a55a;--warn:#f0b232;--bad:#f23f43;--snap:cubic-bezier(.22,1,.36,1);
 --mono:"JetBrains Mono",Consolas,monospace;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -29,6 +29,7 @@ header p{margin:0;color:var(--dim);max-width:65ch}
 .links{display:flex;gap:8px;white-space:nowrap}
 .links a,.links button,.chips button{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:2px;cursor:pointer;text-decoration:none;color:var(--ink)}
 .links a,.links button{height:40px;padding:0 16px}
+.links button,dialog button{text-transform:inherit;letter-spacing:inherit}
 .links a,button{transition:background-color .08s ease,color .08s ease,border-color .08s ease}
 .controls{margin:40px 0 32px;padding-bottom:32px;border-bottom:1px solid var(--line)}
 /* Segmented controls: .ind is the block that jumps to the active button */
@@ -47,7 +48,7 @@ header p{margin:0;color:var(--dim);max-width:65ch}
 .bar label{display:flex;gap:8px;align-items:center;cursor:pointer}
 .bar input[type=checkbox]{accent-color:var(--acc);width:16px;height:16px;margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{height:32px;padding:0 12px;font-size:14px;color:var(--dim)}
+.chips button{height:32px;padding:0 12px;font-size:14px;color:var(--dim);background:none;border-color:transparent}
 .chips [aria-pressed=true]{background:var(--field);border-color:var(--ink);color:var(--ink)}
 [aria-pressed=true] .n{color:inherit}
 .status{color:var(--dim);margin:0 0 16px}
@@ -84,7 +85,11 @@ dialog img{display:block;min-height:0;width:100%;max-height:calc(100dvh - 92px);
 .tag{background:rgba(236,234,228,.06);color:var(--dim);border-radius:2px;padding:4px 8px;font-size:11px}
 .tag.note{background:none;box-shadow:inset 0 0 0 1px var(--line)}
 .tag.risk{background:rgba(240,178,50,.1);color:var(--warn)}
-.meta{margin:0;text-wrap:balance;font-size:11px;color:var(--dim);overflow-wrap:anywhere}
+/* Always one line, so tags line up across a row; a long author name is cut */
+.meta{display:flex;margin:0;font-size:11px;color:var(--dim);white-space:nowrap}
+.meta span{flex:none}
+.meta span:first-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.meta span+span::before{content:"·";margin:0 8px}
 .more{display:block;margin:32px auto 0;height:48px;padding:0 32px;background:var(--acc);color:var(--bg);border:1px solid var(--acc);cursor:pointer;font-weight:600}
 footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
 footer p{margin:0 0 8px;max-width:65ch}
@@ -124,7 +129,7 @@ const T={
 en:{intro:"Client mods, plugins and themes for Discord. Pick what you want it to do and follow the official link.",safe:"Hide risky",more:"Show more",
 foot:"Client mods are against Discord's Terms of Service, so use them at your own risk. This project is not affiliated with Discord, and being listed is not a security audit. Entries tagged Risky may break Discord rules or upset other members. Not reviewed means a script added the project.",
 date:"Updated",search:"Search by name, author or description",searchL:"Search",modL:"Works with",sortL:"Sort by",found:"Found",none:"Nothing matches. Try removing a filter.",fail:"The catalog could not be loaded. Reload the page to try again.",
-builtin:"Built in, switch on in settings",alive:"Hide abandoned",archived:"Archived",stale:"Abandoned",staleL:"No updates for two years or more",autoTag:"Not reviewed",autoL:"Added by a script, nobody has looked at it yet",zoom:"Preview",close:"Close",noimg:"Without preview",risk:"Risky",riskL:"May break Discord rules or upset other members",stars:"stars",dl:"downloads",
+builtin:"Built in",builtinL:"Comes with Vencord, switch it on in settings",alive:"Hide abandoned",archived:"Archived",stale:"Abandoned",staleL:"No updates for two years or more",autoTag:"Not reviewed",autoL:"Added by a script, nobody has looked at it yet",zoom:"Preview",close:"Close",noimg:"Without preview",risk:"Risky",riskL:"May break Discord rules or upset other members",stars:"stars",dl:"downloads",
 tabs:{client:"Mods and clients",plugin:"Plugins",theme:"Themes"},
 mods:{"":"Any mod",betterdiscord:"BetterDiscord",vencord:"Vencord"},plat:{"":"Any platform",windows:"Windows",macos:"macOS",linux:"Linux",web:"Browser",console:"Consoles",other:"Other devices",android:"Android",ios:"iOS"},
 sorts:{pop:"Popular",new:"Recent",az:"A–Z"},
@@ -133,7 +138,7 @@ dark:"Dark",light:"Light",black:"Black",transparent:"Transparent",flat:"Flat","h
 ru:{intro:"Моды, плагины и темы для Discord. Выберите, что мод должен уметь, и переходите по официальной ссылке.",safe:"Без рискованных",more:"Показать ещё",
 foot:"Моды клиента нарушают условия использования Discord, вы ставите их на свой риск. Проект не связан с Discord, а наличие в списке не означает проверку безопасности. Метка «Рискованный»: может нарушать правила Discord или мешать другим. «Не проверен»: проект добавил скрипт.",
 date:"Обновлено",search:"Название, автор или описание",searchL:"Поиск",modL:"Подходит для",sortL:"Сортировка",found:"Найдено",none:"Ничего не нашлось. Попробуйте убрать один из фильтров.",fail:"Не удалось загрузить каталог. Обновите страницу, чтобы попробовать ещё раз.",
-builtin:"Встроен, включается в настройках",alive:"Без заброшенных",archived:"В архиве",stale:"Заброшен",staleL:"Не обновлялся два года или дольше",autoTag:"Не проверен",autoL:"Добавлен скриптом, вручную его ещё не смотрели",zoom:"Превью",close:"Закрыть",noimg:"Без превью",risk:"Рискованный",riskL:"Может нарушать правила Discord или мешать другим",stars:"звёзд",dl:"загрузок",
+builtin:"Встроен",builtinL:"Идёт вместе с Vencord, включается в настройках",alive:"Без заброшенных",archived:"В архиве",stale:"Заброшен",staleL:"Не обновлялся два года или дольше",autoTag:"Не проверен",autoL:"Добавлен скриптом, вручную его ещё не смотрели",zoom:"Превью",close:"Закрыть",noimg:"Без превью",risk:"Рискованный",riskL:"Может нарушать правила Discord или мешать другим",stars:"звёзд",dl:"загрузок",
 tabs:{client:"Моды и клиенты",plugin:"Плагины",theme:"Темы"},
 mods:{"":"Любой мод",betterdiscord:"BetterDiscord",vencord:"Vencord"},plat:{"":"Любая платформа",windows:"Windows",macos:"macOS",linux:"Linux",web:"Браузер",console:"Консоли",other:"Другие устройства",android:"Android",ios:"iOS"},
 sorts:{pop:"Популярные",new:"Новые",az:"А–Я"},
@@ -214,10 +219,13 @@ function card(i){
   if(i.auto)mark(t.autoTag,t.autoL);
   if(i.risk){const r=el("span","tag risk",t.risk);r.title=t.riskL;tags.append(r)}
   if(i.image&&i.kind!=="theme"){const z=el("button","tag",t.zoom);z.type="button";z.setAttribute("aria-label",`${t.zoom}: ${i.name}`);z.onclick=()=>zoom(i);tags.append(z)}
-  const num=n=>n.toLocaleString(lang,{notation:n>=1e4?"compact":"standard"});
-  const meta=[i.author,i.stars!=null?num(i.stars)+" "+t.stars:i.downloads!=null?num(i.downloads)+" "+t.dl:t.builtin,
-    i.updated&&new Date(i.updated).toLocaleDateString(lang,{month:"short",year:"numeric",timeZone:"UTC"})];
-  foot.append(tags,el("p","meta",meta.filter(Boolean).join(" · ")));b.append(foot);li.append(b);return li;
+  const num=n=>n.toLocaleString("en",{notation:"compact",maximumFractionDigits:1});
+  const meta=el("p","meta"),part=(text,title)=>{const x=el("span",null,text);if(title)x.title=title;meta.append(x)};
+  const amount=(sign,n,word)=>part(sign+" "+num(n),n.toLocaleString(lang)+" "+word);
+  part(i.author,i.author);
+  if(i.stars!=null)amount("★",i.stars,t.stars);else if(i.downloads!=null)amount("↓",i.downloads,t.dl);else part(t.builtin,t.builtinL);
+  if(i.updated)part(new Date(i.updated).toLocaleDateString(lang,{month:"short",year:"numeric",timeZone:"UTC"}).replace(/\s*г\.$/,""));
+  foot.append(tags,meta);b.append(foot);li.append(b);return li;
 }
 // Cards with a picture come first and the rest follow under a thin strip, so no row mixes tall and short cards.
 function paint(list,phase){
