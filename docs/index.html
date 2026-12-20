@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src https://betterdiscord.app data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Awesome Discord Mods</title>
+<meta name="description" content="Discord client mods, plugins and themes, filtered by what they do.">
+<style>
+/* Spacing follows an 8px grid (4px for small parts). Radius: card 12, control 8, tag 6. */
+:root{--bg:#f2f3f5;--card:#fff;--ink:#1e1f22;--dim:#4e5058;--mute:#5c5e66;--line:rgba(0,0,0,.1);--acc:#5865f2;--on:#fff;--tag:rgba(88,101,242,.1);--tag-ink:#4450c4;--warn:#8a5200;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1117;--card:#181b24;--ink:#f2f3f5;--dim:#b5bac1;--mute:#949ba4;--line:rgba(255,255,255,.08);--tag:rgba(88,101,242,.15);--tag-ink:#b4bcff;--warn:#e3b567}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/24px "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--tag-ink);outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding:48px 32px 64px}
+header{display:flex;justify-content:space-between;gap:24px;align-items:start}
+h1{font:700 32px/40px "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:var(--dim);max-width:60ch}
+.links{display:flex;gap:16px;align-items:center;white-space:nowrap}
+.links a{color:var(--dim)}
+.links button,.bar input[type=search],.bar select,.chips button{background:var(--card);border:1px solid var(--line);border-radius:8px}
+.links button{height:40px;padding:0 16px;cursor:pointer}
+.controls{margin:32px 0;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{background:none;border:0;border-radius:8px;height:40px;padding:0 16px;cursor:pointer;color:var(--dim);font-weight:600}
+.tabs button:hover{background:var(--tag)}
+.tabs [aria-pressed=true]{background:var(--acc);color:var(--on)}
+.n{font-weight:400;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+[aria-pressed=true] .n{color:inherit}
+.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:16px}
+.bar input[type=search]{flex:1 1 264px;min-width:0}
+.bar input[type=search],.bar select{height:40px;padding:0 16px}
+.bar label{display:flex;gap:8px;align-items:center}
+.bar input[type=checkbox]{accent-color:var(--acc);width:16px;height:16px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{height:32px;padding:0 12px;font-size:14px;line-height:20px;color:var(--dim);cursor:pointer}
+.chips button:hover{color:var(--ink);border-color:var(--tag-ink)}
+.chips [aria-pressed=true]{background:var(--tag);border-color:var(--tag-ink);color:var(--tag-ink)}
+.status{color:var(--mute);font-size:13px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:32px;list-style:none;padding:0;margin:0}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{border-color:var(--tag-ink)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line);display:block}
+.body{padding:24px;display:flex;flex-direction:column;flex:1;min-width:0}
+.card h2{font-size:18px;line-height:24px;font-weight:600;margin:0 0 8px;overflow-wrap:anywhere}
+.card h2 a{color:inherit;text-decoration:none}
+.card h2 a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.card h2 a:focus-visible{outline:0}
+.card h2 a:focus-visible::after{outline:2px solid var(--tag-ink);outline-offset:-2px}
+.desc{margin:0;color:var(--dim);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.foot{margin-top:auto;padding-top:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.tag{background:var(--tag);color:var(--tag-ink);border-radius:6px;padding:0 8px;font-size:12px;line-height:24px}
+.tag.risk{background:none;box-shadow:inset 0 0 0 1px var(--line);color:var(--warn)}
+.meta{margin:0;font-size:13px;line-height:20px;color:var(--mute);overflow-wrap:anywhere}
+.more{display:block;margin:32px auto 0;height:40px;background:var(--acc);color:var(--on);border:0;border-radius:8px;padding:0 24px;cursor:pointer;font-weight:600}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;line-height:20px}
+footer p{margin:0 0 8px;max-width:70ch}
+@media(max-width:600px){.wrap{padding:24px 16px 48px}header{flex-direction:column}.grid{gap:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1>Awesome Discord Mods</h1><p data-t="intro"></p></div>
+<div class="links"><a id="repo" hidden>GitHub</a><button id="lang" type="button"></button></div></header>
+<main>
+<div class="controls">
+<div class="tabs" id="tabs"></div>
+<div class="bar">
+<input type="search" id="q">
+<select id="mod"></select><select id="sort"></select>
+<label><input type="checkbox" id="safe"><span data-t="safe"></span></label>
+</div>
+<div class="chips" id="chips"></div>
+</div>
+<p class="status" id="status" role="status"></p>
+<ul class="grid" id="grid"></ul>
+<button class="more" id="more" type="button" data-t="more" hidden></button>
+</main>
+<footer><p data-t="foot"></p><p id="date"></p></footer>
+</div>
+<script>
+const T={
+en:{intro:"Client mods, plugins and themes for Discord. Pick what you want it to do and follow the official link.",safe:"Hide risky",more:"Show more",
+foot:"Client mods are against Discord's Terms of Service, so use them at your own risk. This project is not affiliated with Discord, and being listed is not a security audit. Entries tagged Risky may break Discord rules or upset other members.",
+date:"Updated",search:"Search by name, author or description",searchL:"Search",modL:"Works with",sortL:"Sort by",found:"Found",none:"Nothing matches. Try removing a filter.",fail:"The catalog could not be loaded. Reload the page to try again.",
+builtin:"Built in, switch on in settings",risk:"Risky",riskL:"May break Discord rules or upset other members",stars:"stars",dl:"downloads",
+tabs:{client:"Mods and clients",plugin:"Plugins",theme:"Themes"},
+mods:{"":"Any mod",betterdiscord:"BetterDiscord",vencord:"Vencord"},plat:{"":"Any platform",windows:"Windows",macos:"macOS",linux:"Linux",web:"Browser",android:"Android"},
+sorts:{pop:"Popular first",new:"Recently updated",az:"By name"},
+f:{"":"All",mod:"Mods for the official app",client:"Separate clients",chat:"Chat",voice:"Voice and streaming",appearance:"Interface",media:"Media",notifications:"Notifications",servers:"Servers and channels",privacy:"Privacy",activity:"Status and activity",friends:"Friends and members",emotes:"Emoji",shortcuts:"Shortcuts and search",fun:"Fun",developers:"Developers",other:"Other",
+dark:"Dark",light:"Light",black:"Black",transparent:"Transparent",flat:"Flat","high-contrast":"High contrast",animated:"Animated",anime:"Anime",blue:"Blue",purple:"Purple",red:"Red",green:"Green"}},
+ru:{intro:"Моды, плагины и темы для Discord. Выберите, что мод должен уметь, и переходите по официальной ссылке.",safe:"Скрыть рискованные",more:"Показать ещё",
+foot:"Моды клиента нарушают условия использования Discord, вы ставите их на свой риск. Проект не связан с Discord, а наличие в списке не означает проверку безопасности. Метка «Рискованный»: может нарушать правила Discord или мешать другим.",
+date:"Обновлено",search:"Название, автор или описание",searchL:"Поиск",modL:"Подходит для",sortL:"Сортировка",found:"Найдено",none:"Ничего не нашлось. Попробуйте убрать один из фильтров.",fail:"Не удалось загрузить каталог. Обновите страницу, чтобы попробовать ещё раз.",
+builtin:"Встроен, включается в настройках",risk:"Рискованный",riskL:"Может нарушать правила Discord или мешать другим",stars:"звёзд",dl:"загрузок",
+tabs:{client:"Моды и клиенты",plugin:"Плагины",theme:"Темы"},
+mods:{"":"Любой мод",betterdiscord:"BetterDiscord",vencord:"Vencord"},plat:{"":"Любая платформа",windows:"Windows",macos:"macOS",linux:"Linux",web:"Браузер",android:"Android"},
+sorts:{pop:"Сначала популярные",new:"Недавно обновлённые",az:"По названию"},
+f:{"":"Все",mod:"Моды для официального приложения",client:"Отдельные клиенты",chat:"Чат",voice:"Голос и стримы",appearance:"Интерфейс",media:"Медиа",notifications:"Уведомления",servers:"Серверы и каналы",privacy:"Приватность",activity:"Статус и активность",friends:"Друзья и участники",emotes:"Эмодзи",shortcuts:"Быстрые действия и поиск",fun:"Развлечения",developers:"Разработчикам",other:"Другое",
+dark:"Тёмные",light:"Светлые",black:"Чёрные",transparent:"Прозрачные",flat:"Плоские","high-contrast":"Контрастные",animated:"Анимированные",anime:"Аниме",blue:"Синие",purple:"Фиолетовые",red:"Красные",green:"Зелёные"}}};
+const $=id=>document.getElementById(id),PAGE=48,h=new URLSearchParams(location.hash.slice(1));
+const s={tab:h.get("tab")||"client",f:h.get("f")||"",mod:h.get("mod")||"",sort:h.get("sort")||"pop",q:h.get("q")||"",safe:h.get("safe")||""};
+let lang=h.get("lang")||(navigator.language.startsWith("ru")?"ru":"en"),items=[],updated="",limit=PAGE;
+if(!T[lang])lang="en";
+if(!T.en.tabs[s.tab])s.tab="client";
+if(!T.en.sorts[s.sort])s.sort="pop";
+const tabOf=i=>i.kind==="mod"?"client":i.kind;
+const facets=i=>tabOf(i)==="client"?[i.kind]:i.kind==="theme"?i.style:i.fn;
+const fits=i=>tabOf(i)==="client"?i.platforms:i.works;
+const about=i=>i.about?i.about[lang]:i.desc;
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+// Vencord publishes no download numbers, so its plugins are mixed in at even steps instead of sinking to the end.
+function rank(list){
+  if(s.sort==="az")return list.sort((a,b)=>a.name.localeCompare(b.name));
+  if(s.sort==="new")return list.sort((a,b)=>(b.updated||"").localeCompare(a.updated||""));
+  const groups=["betterdiscord","vencord","github"].map(src=>list.filter(i=>i.source===src).sort((a,b)=>(b.downloads||b.stars||0)-(a.downloads||a.stars||0)));
+  return groups.flatMap(g=>g.map((i,k)=>[k/g.length,i])).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+}
+function button(box,key,label,n,on,pick){
+  const b=el("button",null,label+" ");b.type="button";b.dataset.key=key;b.setAttribute("aria-pressed",on);b.append(el("span","n",n));
+  b.onclick=()=>{pick();limit=PAGE;render();[...box.children].find(x=>x.dataset.key===key)?.focus()};box.append(b);
+}
+function options(sel,map,val){sel.replaceChildren(...Object.entries(map).map(([k,v])=>new Option(v,k,false,k===val)))}
+function card(i){
+  const t=T[lang],li=el("li","card");
+  if(i.image&&i.kind==="theme"){const m=el("img");m.src=i.image;m.alt="";m.loading="lazy";m.onerror=()=>m.remove();li.append(m)}
+  const b=el("div","body"),h2=el("h2"),a=el("a",null,i.name);a.href=i.url;a.target="_blank";a.rel="noopener";h2.append(a);
+  b.append(h2,el("p","desc",about(i)));
+  const foot=el("div","foot"),tags=el("div","tags");
+  for(const x of fits(i))tags.append(el("span","tag",(tabOf(i)==="client"?t.plat:t.mods)[x]));
+  if(i.risk){const r=el("span","tag risk",t.risk);r.title=t.riskL;tags.append(r)}
+  const num=n=>n.toLocaleString(lang,{notation:n>=1e4?"compact":"standard"});
+  const meta=[i.author,i.stars!=null?num(i.stars)+" "+t.stars:i.downloads!=null?num(i.downloads)+" "+t.dl:t.builtin,
+    i.updated&&new Date(i.updated).toLocaleDateString(lang,{month:"short",year:"numeric",timeZone:"UTC"})];
+  foot.append(tags,el("p","meta",meta.filter(Boolean).join(" · ")));b.append(foot);li.append(b);return li;
+}
+function render(){
+  const t=T[lang];document.documentElement.lang=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  $("lang").textContent=lang==="ru"?"English":"Русский";$("q").placeholder=t.search;$("q").setAttribute("aria-label",t.searchL);
+  $("mod").setAttribute("aria-label",t.modL);$("sort").setAttribute("aria-label",t.sortL);
+  const fit=s.tab==="client"?t.plat:t.mods;if(!(s.mod in fit))s.mod="";
+  options($("mod"),fit,s.mod);options($("sort"),t.sorts,s.sort);$("safe").checked=!!s.safe;
+  const words=s.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const base=items.filter(i=>{const x=`${i.name} ${i.author} ${i.desc} ${about(i)}`.toLowerCase();return(!s.safe||!i.risk)&&words.every(w=>x.includes(w))});
+  $("tabs").replaceChildren();
+  for(const k in t.tabs)button($("tabs"),k,t.tabs[k],base.filter(i=>tabOf(i)===k).length,s.tab===k,()=>{s.tab=k;s.f="";s.mod=""});
+  const pool=base.filter(i=>tabOf(i)===s.tab&&(!s.mod||fits(i).includes(s.mod)));
+  $("chips").replaceChildren();
+  for(const k in t.f){const n=k?pool.filter(i=>facets(i).includes(k)).length:pool.length;
+    if(n||!k||s.f===k)button($("chips"),k,t.f[k],n,s.f===k,()=>{s.f=s.f===k?"":k})}
+  const list=rank(pool.filter(i=>!s.f||facets(i).includes(s.f)));
+  $("status").textContent=list.length?`${t.found}: ${list.length}`:t.none;
+  $("grid").replaceChildren(...list.slice(0,limit).map(card));$("more").hidden=list.length<=limit;
+  $("date").textContent=`${t.date}: ${updated}`;
+  const p=new URLSearchParams(Object.entries({...s,lang}).filter(([,v])=>v));history.replaceState(null,"","#"+p);
+}
+$("q").value=s.q;
+$("q").oninput=e=>{s.q=e.target.value;limit=PAGE;render()};
+$("mod").onchange=e=>{s.mod=e.target.value;limit=PAGE;render()};
+$("sort").onchange=e=>{s.sort=e.target.value;render()};
+$("safe").onchange=e=>{s.safe=e.target.checked?"1":"";render()};
+$("lang").onclick=()=>{lang=lang==="ru"?"en":"ru";render()};
+$("more").onclick=()=>{limit+=PAGE;render()};
+if(location.hostname.endsWith(".github.io")){const r=$("repo");r.href=`https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}`;r.hidden=false}
+fetch("catalog.json").then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{items=d.items;updated=d.updated;render()})
+.catch(()=>{render();$("status").textContent=T[lang].fail});
+</script>
+</body>
+</html>

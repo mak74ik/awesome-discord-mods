@@ -1,0 +1,212 @@
+{
+  "clients": [
+    {
+      "repo": "Vendicated/Vencord",
+      "name": "Vencord",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "url": "https://vencord.dev/download",
+      "en": "Plugins are built in and switched on in settings. Loads BetterDiscord themes.",
+      "ru": "Плагины уже встроены и включаются в настройках. Понимает темы BetterDiscord."
+    },
+    {
+      "repo": "BetterDiscord/BetterDiscord",
+      "name": "BetterDiscord",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "url": "https://betterdiscord.app",
+      "en": "Has its own store of plugins and themes that you install one by one.",
+      "ru": "Свой магазин плагинов и тем, ставятся по одному."
+    },
+    {
+      "repo": "Equicord/Equicord",
+      "name": "Equicord",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "en": "A Vencord fork with a larger set of plugins.",
+      "ru": "Форк Vencord с более широким набором плагинов."
+    },
+    {
+      "repo": "moonlight-mod/moonlight",
+      "name": "moonlight",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A smaller mod built around extensions.",
+      "ru": "Мод поменьше, построен вокруг расширений."
+    },
+    {
+      "repo": "uwu/shelter",
+      "name": "shelter",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A lightweight mod with its own plugins.",
+      "ru": "Лёгкий мод со своими плагинами."
+    },
+    {
+      "repo": "GooseMod/OpenAsar",
+      "name": "OpenAsar",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "Open-source replacement for part of the official desktop app (app.asar).",
+      "ru": "Открытая замена части официального приложения (app.asar)."
+    },
+    {
+      "repo": "Vencord/Vesktop",
+      "name": "Vesktop",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A separate Discord app with Vencord inside and better Linux support.",
+      "ru": "Отдельное приложение Discord с Vencord внутри и лучшей поддержкой Linux."
+    },
+    {
+      "repo": "Legcord/Legcord",
+      "name": "Legcord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A lightweight custom client with themes and plugins.",
+      "ru": "Лёгкий клиент с темами и плагинами."
+    },
+    {
+      "repo": "SpikeHD/Dorion",
+      "name": "Dorion",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A tiny client with fast startup, themes and plugins.",
+      "ru": "Маленький клиент с быстрым запуском, темами и плагинами."
+    },
+    {
+      "repo": "SpacingBat3/WebCord",
+      "name": "WebCord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "An Electron client that works without the Discord API.",
+      "ru": "Клиент на Electron, который не использует Discord API."
+    },
+    {
+      "repo": "Milkshiift/GoofCord",
+      "name": "GoofCord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A highly configurable client focused on privacy.",
+      "ru": "Гибко настраиваемый клиент с упором на приватность."
+    },
+    {
+      "repo": "ayn2op/discordo",
+      "name": "discordo",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "Discord in your terminal.",
+      "ru": "Discord прямо в терминале.",
+      "risk": true
+    },
+    {
+      "repo": "uowuo/abaddon",
+      "name": "Abaddon",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A native C++ and GTK client with voice support.",
+      "ru": "Нативный клиент на C++ и GTK с голосовой связью.",
+      "risk": true
+    },
+    {
+      "repo": "Aliucord/Aliucord",
+      "name": "Aliucord",
+      "group": "mod",
+      "platforms": [
+        "android"
+      ],
+      "en": "A mod for the Discord Android app, with plugins.",
+      "ru": "Мод для Android-приложения Discord, с плагинами."
+    }
+  ],
+  "topics": [
+    "discord-mod",
+    "betterdiscord",
+    "vencord",
+    "discord-theme",
+    "betterdiscord-plugin",
+    "vencord-plugin"
+  ],
+  "min_stars": 50,
+  "max_age_days": 730,
+  "blocked": {
+    "shellleechsalvage/Vencord": "Uses the Vencord name and offers its own installer; not the official repository",
+    "betterdiscordbd/BetterDiscord": "Uses the BetterDiscord name; not the official repository"
+  },
+  "blocked_words": [
+    "nitro",
+    "snipers?",
+    "self-?bot",
+    "tokens?",
+    "quests?",
+    "game[ -]badges?",
+    "bots?",
+    "exploits?",
+    "dotfiles",
+    "bypass",
+    "nft"
+  ],
+  "skipped": [
+    "4evy/nixcord",
+    "LoreanXavier/gravecord",
+    "Necrosiak/Steamcord"
+  ],
+  "kinds": {
+    "mwittrien/BetterDiscordAddons": "plugin",
+    "TheCommieAxolotl/BetterDiscord-Stuff": "plugin"
+  }
+}
