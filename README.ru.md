@@ -2,6 +2,8 @@
 
 Моды, альтернативные клиенты, плагины и темы для Discord, разложенные по функциям.
 
+[![Каталог: 197 модов и клиентов с поиском, фильтрами по платформе и типу](docs/screenshot-ru.png)](https://mak74ik.github.io/awesome-discord-mods)
+
 **[Открыть каталог с поиском](https://mak74ik.github.io/awesome-discord-mods)** · [English version](README.md)
 
 - **Фильтры по функциям:** чат, голос, приватность, уведомления, серверы и другое.
