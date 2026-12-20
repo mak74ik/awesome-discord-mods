@@ -4,7 +4,7 @@
 
 [![Каталог: 197 модов и клиентов с поиском, фильтрами по платформе и типу](docs/screenshot-ru.png)](https://mak74ik.github.io/awesome-discord-mods)
 
-**[Открыть каталог с поиском](https://mak74ik.github.io/awesome-discord-mods)** · [English version](README.md)
+**[Открыть каталог с поиском](https://mak74ik.github.io/awesome-discord-mods)** · [English version](README.md) · Такой же список для Telegram: [Awesome Telegram Mods](https://github.com/mak74ik/awesome-telegram-mods/blob/main/README.ru.md)
 
 - **Фильтры по функциям:** чат, голос, приватность, уведомления, серверы и другое.
 - **Официальные ссылки:** плагины взяты из магазина BetterDiscord и списка плагинов Vencord, а известные репозитории-подделки заблокированы.

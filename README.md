@@ -4,7 +4,7 @@ Discord client mods, alternative clients, plugins and themes, sorted by what the
 
 [![The catalog: 197 mods and clients with search, platform and type filters](docs/screenshot-en.png)](https://mak74ik.github.io/awesome-discord-mods)
 
-**[Open the searchable catalog](https://mak74ik.github.io/awesome-discord-mods)** · [Русская версия](README.ru.md)
+**[Open the searchable catalog](https://mak74ik.github.io/awesome-discord-mods)** · [Русская версия](README.ru.md) · Sister list: [Awesome Telegram Mods](https://github.com/mak74ik/awesome-telegram-mods)
 
 - **Filter by function:** chat, voice, privacy, notifications, servers and more.
 - **Official links:** plugins come from the BetterDiscord store and the Vencord plugin list, and known copycat repositories are blocked.

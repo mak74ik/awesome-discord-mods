@@ -31,7 +31,10 @@ h1{font-size:36px;font-weight:700;line-height:1.2;letter-spacing:-.02em;margin:0
 header p{margin:0;color:var(--dim);max-width:65ch}
 /* Technical text: counters, tags, metadata */
 .n,.tag,.meta,.status,#date,.links,.split,dialog div{font-family:var(--mono);font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:.08em;font-variant-numeric:tabular-nums}
-.links{display:flex;gap:8px;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:8px;white-space:nowrap}
+.links b{display:inline-flex;align-items:center;height:40px;padding:0 16px;font-weight:400;background:var(--ink);color:var(--bg);border-radius:0 2px 2px 0}
+.links nav{display:flex}
+.links nav a{border-right:0;border-radius:2px 0 0 2px}
 .links a,.links button,.chips button{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:2px;cursor:pointer;text-decoration:none;color:var(--ink)}
 .links a,.links button{height:40px;padding:0 16px}
 .links button,dialog button{text-transform:inherit;letter-spacing:inherit}
@@ -110,7 +113,7 @@ button:hover .n{color:inherit}
 <body>
 <div class="wrap">
 <header><div><h1>Awesome Discord Mods</h1><p data-t="intro"></p></div>
-<div class="links"><a id="repo" hidden>GitHub</a><button id="lang" type="button"></button></div></header>
+<div class="links"><nav aria-label="Catalogs"><a href="https://mak74ik.github.io/awesome-telegram-mods/">Telegram</a><b aria-current="page">Discord</b></nav><a id="repo" hidden>GitHub</a><button id="lang" type="button"></button></div></header>
 <main>
 <div class="controls">
 <div class="seg tabs" id="tabs"></div>
