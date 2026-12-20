@@ -1,0 +1,16 @@
+name: Add a project / Добавить проект
+description: Suggest a Discord client, mod or tool
+title: "Add: "
+body:
+  - type: input
+    id: repo
+    attributes: {label: Repository / Репозиторий, placeholder: "https://github.com/owner/project"}
+    validations: {required: true}
+  - type: input
+    id: platforms
+    attributes: {label: Platforms / Платформы, placeholder: "Windows, Linux, Android"}
+    validations: {required: true}
+  - type: textarea
+    id: about
+    attributes: {label: What does it do? / Что он делает?}
+    validations: {required: true}

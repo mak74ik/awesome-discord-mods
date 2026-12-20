@@ -1,0 +1,170 @@
+# repository | group | platforms | flags | name (optional)
+# group: mod = changes the official app, client = separate app, tool = installer or helper
+# platforms: w Windows, m macOS, l Linux, b browser, a Android, i iOS, c consoles, o other devices
+# flags: t = runs in a terminal, w = wraps the official website (other clients are marked risky)
+# The description, stars and archive status come from GitHub.
+
+# Mods: desktop
+replugged-org/replugged | mod | wml
+powercord-org/powercord | mod | wml
+Jiiks/BetterDiscordApp | mod | wm | | BetterDiscord (original)
+leovoel/BeautifulDiscord | mod | wml
+joe27g/EnhancedDiscord | mod | wml
+mlvzk/discocss | mod | ml
+GeopJr/Crycord | mod | wml
+Velocity-Discord/Velocity | mod | wml
+HolyMod/HolyMod | mod | wml
+xhyrom/hykord | mod | wml
+aero-mod/aero | mod | wml
+verticalsync/Suncord | mod | wml
+Davilarek/Vencord | mod | wml | | BetterVencord
+StupidityDB/VencordPlus | mod | wml
+Pharaoh2k/BetterEquicord | mod | wml
+rikka-org/Rikka | mod | wml
+Dr-Discord/DrDiscord | mod | w
+Ratismal/DiscordInjections | mod | wml
+unbound-desktop/unbound-desktop | mod | wml
+RoboChimera/ChimeraCord | client | lo | w
+# Mods: phones
+bunny-mod/Bunny | mod | ai
+vendetta-mod/Vendetta | mod | ai
+pyoncord/poc | mod | ai | | Pyoncord
+revenge-mod/revenge-bundle-next | mod | a | | Revenge Next
+kmmiio99o/ShiggyCord | mod | ai
+amsryq/wintry | mod | ai
+rniii/linecord | mod | ai
+ApexTeamPL/voxi-bundle | mod | ai | | Voxi
+bound-mod/bound | mod | ai
+Endcord/endcord-mobile | mod | ai | | Endcord Mobile
+CloudySn0w/BTLoader | mod | i
+Treecord/Treecord | mod | a
+Aliucord/AliucordRN | mod | a
+# Installers and helpers
+Vencord/Installer | tool | wml | | Vencord Installer
+BetterDiscord/Installer | tool | wml | | BetterDiscord Installer
+bb010g/betterdiscordctl | tool | l
+Aliucord/Manager | tool | a | | Aliucord Manager
+revenge-mod/revenge-manager | tool | a | | Revenge Manager
+Valenced/valenced-manager | tool | a | | Valenced Manager
+uwu/sheltupdate | tool | wml
+MeguminSama/Discord-Modloader | tool | wl
+fishwaree/VencordAutoPatcher | tool | w
+4evy/nixcord | tool | lm
+BetterDiscordBuilder/bdbuilder | tool | wml
+Kyza/ittai | tool | wml
+geniiii/ripcord-community-fix | tool | w
+geniiii/patcher | tool | w | | Ripcord patcher
+Zyrenth/DiscordLauncher | tool | w
+SpikeHD/Orbolay | tool | wml
+# Clients that wrap the website
+Vencord/Vendroid | client | a | w
+nin0-dev/VendroidEnhanced | client | a | w
+maltejur/discord-screenaudio | client | l | w
+aiko-chan-ai/DiscordBotClient | client | wml | w
+samuelscheit/discord-bot-client | client | wml | w
+ChrisEric1/ChrisEric1.GitHub.io | client | wmla | w | Discord Bot Client (2022)
+voxa-org/Voxa | client | m | w
+DiscordTauri/discord-tauri | client | wml | w
+khlam/discord-sandboxed | client | wml | w
+verticalsync/Sunroof | client | wml | w
+japandotorg/LemonCord | client | wml | w
+Legcord/Legacy | client | wm | w | Legcord Legacy
+iamtraction/WebCord | client | wml | w | WebCord (Go)
+ulughann/rustCord | client | wml | w | rustCord (Pake)
+SrWither/DiscordBSD | client | o | w
+realffqq/Discord-BSD | client | o | w
+vistafan12/discord-ppc | client | o | w
+Endcord/EndcordDesktop | client | wml | w | Endcord Desktop
+OldCord-Client/2018Cord | client | w | w
+OfficiallySp/FeatherCord | client | wml | w
+# Native clients: desktop
+diamondburned/gtkcord3 | client | l
+dosdude1/discord-lite | client | m | | Discord Lite
+not-nullptr/Aerochat | client | w
+Maxokie/Updated-Aerochat | client | w
+WindowsAppCommunity/Quarrel | client | wc
+ruslang02/discord-qt | client | wml
+EnyoYoen/Fast-Discord | client | wml
+Naticord/naticord | client | w
+RshaCuDeVidro/larperCord | client | w
+scopeclient/scope | client | wml
+Ak4ai/Litecord | client | w
+Flaim92/astra-ds | client | w | | Astra
+SeungheonOh/DisCpp | client | l
+maj113/MaiCord | client | wla
+Coding-Bunker/unofficial-discord-client | client | wl
+ranchester2/mirdorph | client | l
+volatide/concord | client | l | | concord (Qt5)
+Ly-sec/Cressida | client | l
+txtsd/kind | client | wml
+s1099/oxidecord | client | wml
+DoaJCBlogger/Talk32 | client | w
+gaouservbf/EveryDiscord | client | w
+henry232323/Pesterchum-Discord | client | w
+hiddenFSBuser/IMDiscord | client | w
+thehatkid/Minicord | client | w
+OJddJO/MiniCord | client | w | | MiniCord (Python)
+VerityOfficial/AeroCord | client | w
+soukouki/micro-discord | client | l
+hlafaille/Harmony | client | wml
+TudbuT/bottyclient | client | wml
+# Native clients: Apple
+tealbathingsuit/accord | client | m
+slice/cyclone | client | m
+pranavkarthik10/DiscordSwiftUI | client | mi
+andre4ik3/NativeCord | client | m
+cellomonster/iOS-Discord-Classic | client | i | | Discord Classic
+TorutheRedFox/iOS-Discord-Classic | client | i | | Discord Classic (continued)
+DiscordMessenger/Purplecord | client | i
+# Native clients: Android
+MateriiApps/OpenCord | client | a
+leap0x7b/Droidcord | client | a
+gtrxAC/Discofi-Android | client | a | | Discofi for Android
+# Terminal and chat bridges
+Bios-Marcel/cordless | client | wml | t
+gord-project/gord | client | wml | t
+mitchweaver/Discline | client | ml | t
+linuxmobile/oxicord | client | wml | t
+xynxynxyn/terminal-discord | client | wml | t
+DvorakDwarf/disrust | client | l | t
+lhitori/ToastCord | client | wml | t
+NatTupper/dline | client | l | t
+ploglabs/molly-terminal | client | ml | t
+RX14/discord-curses | client | l | t
+freyamade/crcophony | client | l | t
+YetAnotherMechanicusEnjoyer/vimcord | client | l | t
+mcxiv/10cord | client | wml | t
+rustbaeceans/discordterm | client | l | t
+n0la/ncdc | client | l | t
+lexffe/discorder | client | wml | t
+diamondburned/protocord | client | l | t
+terminal-discord/weechat-discord | client | ml | t
+sm00th/bitlbee-discord | client | l | t
+mk-fg/reliable-discord-client-irc-daemon | client | l | t | rdircd
+henesy/disco | client | o | t
+# Consoles
+cheuble/3DiScord | client | c
+yourWaifu/Unofficial-Discord-3DS-Client | client | c
+XeathJP/A-client-for-Discord-for-3DS | client | c
+devingDev/VitaCord | client | c
+WeegeeDEVELOPER/VitaCord-Reboot | client | c
+Brendonm17/Cordless | client | c | | Cordless (PS Vita)
+Grarak/NXCord | client | c
+vbe0201/switchcord | client | c
+abhi245y/dcord | client | c
+DanielSant0s/PS2Discord | client | c
+JohnyTheCarrot/DiscordGB | client | c
+# Old phones, watches and unusual systems
+gtrxAC/discord-j2me | client | o
+gtrxAC/Discofi | client | o
+gtrxAC/discord-wap | client | ob
+cyan-2048/Discord4KaiOS | client | o | | Kori (Discord4KaiOS)
+diamondburned/kaicord | client | o
+ruslang02/discord-symbian | client | o
+ruslang02/discord-aos | client | o
+roundedrectangle/SailDiscord | client | o | | Sailcord
+Zaffox/Discord-WearOS | client | o
+tbodt/crocodile | client | o
+kolejker/diskcord | client | b
+ZenithRogue/DiscordFlex | client | b
+fsh-org/Fshcord | client | b

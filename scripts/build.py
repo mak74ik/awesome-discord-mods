@@ -112,57 +112,122 @@ def from_vencord(rows):
         }
 
 
+CODES = {"w": "windows", "m": "macos", "l": "linux", "b": "web", "a": "android", "i": "ios", "c": "console", "o": "other"}
+
+
+def listed_clients(curated):
+    """Hand-picked entries: curated.json has our own descriptions, projects.txt uses GitHub's."""
+    found = {c["repo"].lower(): c for c in curated["clients"]}
+    for line in (ROOT / "data/projects.txt").read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        repo, group, codes, flags, name = ([p.strip() for p in line.split("|")] + ["", ""])[:5]
+        if repo.lower() in found:
+            sys.exit(f"{repo} is listed twice")
+        found[repo.lower()] = {
+            "repo": repo, "group": group, "platforms": [CODES[c] for c in codes], "name": name or repo.split("/")[1],
+            "terminal": "t" in flags, "risk": group == "client" and "w" not in flags,
+        }
+    return found
+
+
+# New projects are added without a person looking at them, and searches for "discord client" also return
+# token grabbers and fake downloads. So the description has to say it is a client, and anything else is refused.
+IS_CLIENT = re.compile(r"discord[\w\s,()/-]{0,30}\bclient\b|client\b[\w\s,()/-]{0,40}\bdiscord\b|"
+                       r"\bmod(ification)?\b[\w\s]{0,20}\bdiscord\b|discord[\w\s]{0,12}\bmod\b", re.I)
+NOT_CLIENT = re.compile(r"\b(rich presence|presence|rpc|bots?|librar(y|ies)|api|sdk|framework|lavalink|music|plugins? (for|made)|"
+                        r"my plugins|themes? for|quests?|badges?|grabs?|grabber|stealer|\w*rat|tokens?|exploits?|crash|nuk\w+|"
+                        r"destroy\w*|self-?bots?|nitro|mcp|tunnel|proxy|crates?|rest|gateway|websocket|docs|notes|"
+                        r"awesome|collection|list|archive|scrap\w+|datamin\w+|undetected|crack\w*|cheats?|free nitro|full version|"
+                        r"installer|download|template|extension|bridge|translat\w+|delet\w+|userscript|"
+                        r"repository|plugin that|toolkit|server.side|(your|the|official) discord client)\b|plugins?\b(?=[^\n]*\n)", re.I)
+
+
+def is_new_client(r, curated, names, today):
+    rules, text = curated["auto"], r["description"] or ""
+    old_enough = (today - dt.date.fromisoformat(r["created_at"][:10])).days >= rules["min_age_days"]
+    return (r["stargazers_count"] >= rules["min_stars"] and old_enough and not r["fork"]
+            and r["language"] and r["license"]  # fakes tend to have neither source code nor a licence
+            and r["language"] not in ("CSS", "SCSS", "Less")
+            and r["name"].lower() not in names  # same name as a known project, other owner
+            and IS_CLIENT.search(text) and not NOT_CLIENT.search(f"{r['name'].replace('-', ' ')}\n{text} {' '.join(r['topics'])}")
+            and "plugin" not in r["name"].lower())
+
+
+def guess(r):
+    """Group, platforms and terminal flag of a project nobody has reviewed yet."""
+    text = f"{r['name']} {r['description']} {' '.join(r['topics'])}".lower()
+    words = {"windows": r"windows|winui|uwp", "macos": r"mac ?os|macs?\b", "linux": r"linux|gtk|wayland", "web": r"browser extension|userscript",
+             "android": r"android|mobile", "ios": r"\bios\b|iphone|ipad", "console": r"nintendo|playstation|\bps[2-5]\b|vita|xbox|switch"}
+    platforms = [p for p, w in words.items() if re.search(w, text)]
+    terminal = bool(re.search(r"\btui\b|terminal|ncurses|command.line", text))
+    return {"group": "mod" if re.search(r"\bmod(ification)?\b", r["description"], re.I) else "client", "platforms": platforms,
+            "terminal": terminal, "name": r["name"], "auto": True}
+
+
 def from_github(curated, today):
-    listed = {c["repo"].lower(): c for c in curated["clients"]}
-    repos = {}
-    for i in range(0, len(curated["clients"]), 8):
-        chunk = curated["clients"][i:i + 8]
-        for r in search("fork:true " + " ".join("repo:" + c["repo"] for c in chunk)):
+    listed = listed_clients(curated)
+    repos, wanted = {}, [c["repo"] for c in listed.values()]
+    for i in range(0, len(wanted), 8):
+        for r in search("fork:true " + " ".join("repo:" + w for w in wanted[i:i + 8])):
             repos[r["full_name"].lower()] = r
-    missing = set(listed) - set(repos)
-    for name in sorted(missing):
-        print("warning: curated repository not found:", name, file=sys.stderr)
+    for name in sorted(set(listed) - set(repos)):
+        print("warning: listed repository not found:", name, file=sys.stderr)
     for topic in curated["topics"]:
         for r in search("topic:" + topic):
+            repos.setdefault(r["full_name"].lower(), r)
+    auto = curated["auto"]
+    for query in ["topic:" + t for t in auto["topics"]] + [f'"{p}" in:description' for p in auto["phrases"]]:
+        for r in search(f"{query} stars:>={auto['min_stars']}"):
             repos.setdefault(r["full_name"].lower(), r)
 
     blocked = {b.lower() for b in [*curated["blocked"], *curated["skipped"]]}
     kinds = {k.lower(): v for k, v in curated["kinds"].items()}
+    names = {n.lower() for c in listed.values() for n in (c["name"], c["repo"].split("/")[1])}
     bad_words = re.compile(r"\b(?:" + "|".join(curated["blocked_words"]) + r")\b")
     cutoff = (today - dt.timedelta(days=curated["max_age_days"])).isoformat()
     for key, r in repos.items():
         desc, topics = " ".join((r["description"] or "").split()), r["topics"]
         c = listed.get(key)
-        if key in blocked or r["archived"]:
+        if key in blocked:
             continue
+        old = "archived" if r["archived"] else "stale" if r["pushed_at"][:10] < cutoff else None
         if not c:
             words = f"{r['name']} {desc} {' '.join(topics)}".lower()
-            if (r["stargazers_count"] < curated["min_stars"] or r["pushed_at"][:10] < cutoff
-                    or bad_words.search(words)):
-                continue
             theme = any(t.endswith("theme") or t.endswith("themes") for t in topics)
             plugin = any(t.endswith("plugin") or t.endswith("plugins") for t in topics)
-            if key in kinds:
-                kind = kinds[key]
-            elif theme and r["language"] in ("CSS", "SCSS", "Less"):
-                kind = "theme"
-            elif plugin and any("betterdiscord" in t or "vencord" in t or "equicord" in t for t in topics):
-                kind = "plugin"
-            else:
-                continue
+            kind = None
+            if r["stargazers_count"] >= curated["min_stars"] and not bad_words.search(words):
+                if key in kinds:
+                    kind = kinds[key]
+                elif theme and r["language"] in ("CSS", "SCSS", "Less"):
+                    kind = "theme"
+                elif (plugin and any("betterdiscord" in t or "vencord" in t or "equicord" in t for t in topics)
+                      and not is_new_client(r, curated, names, today)):
+                    kind = "plugin"
+            if not kind:
+                if old or not is_new_client(r, curated, names, today):
+                    continue
+                c = guess(r)
+                print("auto-added:", r["full_name"], c["group"], c["platforms"])
         works = [m for m in ("betterdiscord", "vencord") if any(m in t for t in topics)]
         yield {
             "id": "gh-" + r["full_name"], "name": c["name"] if c else r["full_name"],
             "kind": c["group"] if c else kind, "source": "github", "desc": desc,
+            "about": {"en": c["en"], "ru": c["ru"]} if c and "en" in c else None,
             "author": r["owner"]["login"],
             "works": [] if c else (["betterdiscord", "vencord"] if kind == "theme" else works),
-            "about": {"en": c["en"], "ru": c["ru"]} if c else None,
             "fn": [] if c else functions_for([], f"{r['name']} {desc}", kind),
             "style": [], "platforms": c["platforms"] if c else [], "stars": r["stargazers_count"],
+            "terminal": bool(c and c.get("terminal")), "auto": bool(c and c.get("auto")), "old": old,
             "updated": r["pushed_at"][:10], "repo": r["html_url"],
             "url": c.get("url", r["html_url"]) if c else r["html_url"],
-            "risk": c.get("risk", False) if c else is_risky(r["name"], desc),
+            "risk": c.get("risk", c.get("auto", False) and c["group"] == "client") if c else is_risky(r["name"], desc),
         }
+
+
+PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "web": "Web",
+             "android": "Android", "ios": "iOS", "console": "Consoles", "other": "Other"}
 
 
 def md(text, limit=110):
@@ -186,11 +251,22 @@ def readme_lists(items, ru):
         "developers": t("For developers", "Для разработчиков"),
     }
     out = []
-    for group, title in (("mod", t("Client mods", "Моды клиента")), ("client", t("Alternative clients", "Альтернативные клиенты"))):
-        out += [f"### {title}", "", t("| Name | Stars | Platforms | About |", "| Название | Звёзды | Платформы | Описание |"), "|---|--:|---|---|"]
-        for i in sorted((i for i in items if i["kind"] == group), key=lambda i: -i["stars"]):
-            out.append(f"| [{i['name']}]({i['repo']}) | {i['stars']} | {', '.join(i['platforms'])} | {i['about']['ru' if ru else 'en']}{' ⚠️' if i['risk'] else ''} |")
-        out.append("")
+    own = [i for i in items if "platforms" in i and i["kind"] in ("mod", "client", "tool")]
+    columns = [t("| Name | Stars | Platforms | About |", "| Название | Звёзды | Платформы | Описание |"), "|---|--:|---|---|"]
+
+    def project(i):
+        about = i["about"]["ru" if ru else "en"] if i["about"] else md(i["desc"])
+        marks = (" ⚠️" if i["risk"] else "") + (" 🤖" if i["auto"] else "")
+        return f"| [{md(i['name'])}]({i['repo']}) | {i['stars']} | {', '.join(PLATFORMS[p] for p in i['platforms'])} | {about}{marks} |"
+
+    for group, title in (("mod", t("Client mods", "Моды клиента")), ("client", t("Alternative clients", "Альтернативные клиенты")),
+                         ("tool", t("Installers and tools", "Установщики и утилиты"))):
+        rows = sorted((i for i in own if i["kind"] == group and not i["old"]), key=lambda i: -i["stars"])
+        out += [f"### {title}", "", *columns, *map(project, rows), ""]
+    rows = sorted((i for i in own if i["old"]), key=lambda i: -i["stars"])
+    out += [f"### {t('Archive', 'Архив')}", "", t("Archived, or no updates for two years. They may not work any more.",
+            "В архиве или без обновлений два года. Могут уже не работать."), "",
+            f"<details><summary>{t('Show', 'Показать')} ({len(rows)})</summary>", "", *columns, *map(project, rows), "", "</details>", ""]
     head = [t("| Name | For | Downloads | About |", "| Название | Для | Загрузки | Описание |"), "|---|---|--:|---|"]
     row = lambda i: f"| [{md(i['name'])}]({i['url']}) | {'Vencord' if i['source'] == 'vencord' else 'BetterDiscord' if i['kind'] == 'plugin' else 'BetterDiscord, Vencord'} | {count(i['downloads']) if 'downloads' in i else t('built in', 'встроен')} | {md(i['desc'])} |"
     themes = sorted((i for i in items if i["kind"] == "theme" and "downloads" in i), key=lambda i: -i["downloads"])

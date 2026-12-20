@@ -147,7 +147,8 @@
       ],
       "en": "Discord in your terminal.",
       "ru": "Discord прямо в терминале.",
-      "risk": true
+      "risk": true,
+      "terminal": true
     },
     {
       "repo": "uowuo/abaddon",
@@ -171,6 +172,354 @@
       ],
       "en": "A mod for the Discord Android app, with plugins.",
       "ru": "Мод для Android-приложения Discord, с плагинами."
+    },
+    {
+      "repo": "sunbird-tools/sunbird",
+      "name": "Sunbird",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "en": "Plugins and themes for Phoenix, Discord's new native client.",
+      "ru": "Плагины и темы для Phoenix, нового нативного клиента Discord."
+    },
+    {
+      "repo": "Nanda070/phoecord",
+      "name": "PhoeCord",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A Phoenix mod loader with plugins modelled on Vencord's.",
+      "ru": "Загрузчик модов для Phoenix с плагинами по образцу Vencord."
+    },
+    {
+      "repo": "Endcord/Endcord",
+      "name": "Endcord",
+      "group": "mod",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "en": "A Vencord fork that adds plugins and themes to the official app.",
+      "ru": "Форк Vencord: добавляет плагины и темы в официальное приложение."
+    },
+    {
+      "repo": "revenge-mod/revenge-bundle",
+      "name": "Revenge",
+      "group": "mod",
+      "platforms": [
+        "android"
+      ],
+      "en": "Continues Bunny on Android, with plugins, themes and fonts.",
+      "ru": "Продолжение Bunny на Android: плагины, темы и шрифты."
+    },
+    {
+      "repo": "C0C0B01/Kettu",
+      "name": "Kettu",
+      "group": "mod",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "en": "Continues Bunny on Android and iOS; works with or without root on Android.",
+      "ru": "Продолжение Bunny на Android и iOS. На Android работает с root и без него."
+    },
+    {
+      "repo": "Valenced/valenced",
+      "name": "Valenced",
+      "group": "mod",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "en": "Plugins, themes, fonts and icons for the mobile app.",
+      "ru": "Плагины, темы, шрифты и иконки для мобильного приложения."
+    },
+    {
+      "repo": "ra1ncord/rain",
+      "name": "rain",
+      "group": "mod",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "en": "A lightweight mobile mod, currently in beta.",
+      "ru": "Лёгкий мобильный мод, пока в бета-версии."
+    },
+    {
+      "repo": "marioparaschiv/unbound",
+      "name": "Unbound",
+      "group": "mod",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "en": "Plugins, themes, fonts and icon packs for the official mobile app.",
+      "ru": "Плагины, темы, шрифты и наборы иконок для официального мобильного приложения."
+    },
+    {
+      "repo": "Equicord/Equibop",
+      "name": "Equibop",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A Vesktop fork with Equicord already inside.",
+      "ru": "Форк Vesktop, в котором уже стоит Equicord."
+    },
+    {
+      "repo": "gamingdoom/datcord",
+      "name": "Datcord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A privacy-minded client built on Firefox instead of Chromium.",
+      "ru": "Клиент с упором на приватность, на основе Firefox вместо Chromium."
+    },
+    {
+      "repo": "NeverDecaf/discord-PWA",
+      "name": "discord-PWA",
+      "group": "client",
+      "platforms": [
+        "web"
+      ],
+      "en": "Opens the web version of Discord in its own window through a Chromium browser.",
+      "ru": "Открывает веб-версию Discord в отдельном окне через браузер на Chromium."
+    },
+    {
+      "repo": "SwiftcordApp/Swiftcord",
+      "name": "Swiftcord",
+      "group": "client",
+      "platforms": [
+        "macos",
+        "ios"
+      ],
+      "en": "A native SwiftUI client for Mac and iPad.",
+      "ru": "Нативный клиент на SwiftUI для Mac и iPad.",
+      "risk": true
+    },
+    {
+      "repo": "ViceVerse-cz/Serein",
+      "name": "Serein",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A lightweight native client written in Rust.",
+      "ru": "Лёгкий нативный клиент на Rust.",
+      "risk": true
+    },
+    {
+      "repo": "DiscordMessenger/dm",
+      "name": "Discord Messenger",
+      "group": "client",
+      "platforms": [
+        "windows"
+      ],
+      "en": "Runs on old Windows versions, down to Windows 2000.",
+      "ru": "Работает на старых версиях Windows, вплоть до Windows 2000.",
+      "risk": true
+    },
+    {
+      "repo": "diamondburned/dissent",
+      "name": "Dissent",
+      "group": "client",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "en": "A small GTK4 client made for Linux desktops, formerly gtkcord4.",
+      "ru": "Небольшой клиент на GTK4 для Linux, раньше назывался gtkcord4.",
+      "risk": true
+    },
+    {
+      "repo": "chojs23/concord",
+      "name": "Concord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A terminal client in Rust with voice playback.",
+      "ru": "Клиент для терминала на Rust, умеет воспроизводить голос.",
+      "risk": true,
+      "terminal": true
+    },
+    {
+      "repo": "VRonGitHub/RustCord",
+      "name": "RustCord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A native Rust client that looks like Discord, without a browser engine.",
+      "ru": "Нативный клиент на Rust, похож на Discord, но без браузерного движка.",
+      "risk": true
+    },
+    {
+      "repo": "donacord/donacord",
+      "name": "Donacord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A terminal client in Python with its own extensions.",
+      "ru": "Клиент для терминала на Python со своими расширениями.",
+      "risk": true,
+      "terminal": true
+    },
+    {
+      "repo": "yapfast/yapfast",
+      "name": "Yapfast",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "en": "A low-memory native client with voice, video and screen sharing.",
+      "ru": "Нативный клиент с малым расходом памяти, голосом, видео и показом экрана.",
+      "risk": true
+    },
+    {
+      "repo": "EionRobb/purple-discord",
+      "name": "purple-discord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "en": "A plugin that connects Pidgin to Discord.",
+      "ru": "Плагин, который подключает Pidgin к Discord.",
+      "risk": true
+    },
+    {
+      "repo": "UnicordDev/Unicord",
+      "name": "Unicord",
+      "group": "client",
+      "platforms": [
+        "windows"
+      ],
+      "en": "A native client for Windows 10 and Windows 10 Mobile.",
+      "ru": "Нативный клиент для Windows 10 и Windows 10 Mobile.",
+      "risk": true
+    },
+    {
+      "repo": "llsc12/Paicord",
+      "name": "Paicord",
+      "group": "client",
+      "platforms": [
+        "macos",
+        "ios"
+      ],
+      "en": "A native Swift client, still in development.",
+      "ru": "Нативный клиент на Swift, ещё в разработке.",
+      "risk": true
+    },
+    {
+      "repo": "LoreanXavier/gravecord",
+      "name": "gravecord",
+      "group": "client",
+      "platforms": [
+        "windows"
+      ],
+      "en": "A native Rust client with Vencord and Equicord plugins built in.",
+      "ru": "Нативный клиент на Rust со встроенными плагинами Vencord и Equicord.",
+      "risk": true
+    },
+    {
+      "repo": "ouwou/acheron",
+      "name": "Acheron",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A C++ and Qt client with voice, tabs and several accounts.",
+      "ru": "Клиент на C++ и Qt с голосом, вкладками и несколькими аккаунтами.",
+      "risk": true
+    },
+    {
+      "repo": "l6t9/Lampcord",
+      "name": "Lampcord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "en": "A Material 3 client for phones and desktop, in beta.",
+      "ru": "Клиент в стиле Material 3 для телефонов и компьютера, в бета-версии.",
+      "risk": true
+    },
+    {
+      "repo": "SakuraCordApp/SakuraCord",
+      "name": "SakuraCord",
+      "group": "client",
+      "platforms": [
+        "macos"
+      ],
+      "en": "A native SwiftUI client for macOS.",
+      "ru": "Нативный клиент на SwiftUI для macOS.",
+      "risk": true
+    },
+    {
+      "repo": "mak448a/Qtcord",
+      "name": "Qtcord",
+      "group": "client",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "en": "A lightweight client written in Python and Qt.",
+      "ru": "Лёгкий клиент на Python и Qt.",
+      "risk": true
+    },
+    {
+      "repo": "2b-zipper/TriCord",
+      "name": "TriCord",
+      "group": "client",
+      "platforms": [
+        "console"
+      ],
+      "en": "Discord on a Nintendo 3DS.",
+      "ru": "Discord на Nintendo 3DS.",
+      "risk": true
+    },
+    {
+      "repo": "Stossycord/Stossycord",
+      "name": "Stossycord",
+      "group": "client",
+      "platforms": [
+        "ios"
+      ],
+      "en": "A native Swift client for iPhone and iPad, in beta.",
+      "ru": "Нативный клиент на Swift для iPhone и iPad, в бета-версии.",
+      "risk": true
     }
   ],
   "topics": [
@@ -185,7 +534,12 @@
   "max_age_days": 730,
   "blocked": {
     "shellleechsalvage/Vencord": "Uses the Vencord name and offers its own installer; not the official repository",
-    "betterdiscordbd/BetterDiscord": "Uses the BetterDiscord name; not the official repository"
+    "betterdiscordbd/BetterDiscord": "Uses the BetterDiscord name; not the official repository",
+    "cryst4linqq/TurkoRat": "Describes itself as a grabber of wallets and passwords",
+    "cryst4linqq/TurkoRat-TELEGRAM": "Describes itself as a grabber of wallets and passwords",
+    "Cooktel/Cocktails": "Describes itself as a grabber of wallets and passwords",
+    "itzzkirito/Token-Grabber": "Extracts Discord tokens",
+    "CubeBoltHide/Discord-Stable-Desktop-Full-Version-Desktop": "Poses as an official Discord download and has no source code"
   },
   "blocked_words": [
     "nitro",
@@ -201,12 +555,27 @@
     "nft"
   ],
   "skipped": [
-    "4evy/nixcord",
-    "LoreanXavier/gravecord",
     "Necrosiak/Steamcord"
   ],
   "kinds": {
     "mwittrien/BetterDiscordAddons": "plugin",
     "TheCommieAxolotl/BetterDiscord-Stuff": "plugin"
+  },
+  "auto": {
+    "min_stars": 25,
+    "min_age_days": 30,
+    "topics": [
+      "discord-client",
+      "discord-client-mod",
+      "discord-mod",
+      "discord-tui"
+    ],
+    "phrases": [
+      "discord client",
+      "client for discord",
+      "discord client mod",
+      "mod for discord",
+      "client modification for discord"
+    ]
   }
 }

@@ -6,15 +6,17 @@ Discord client mods, alternative clients, plugins and themes, sorted by what the
 
 - **Filter by function:** chat, voice, privacy, notifications, servers and more.
 - **Official links:** plugins come from the BetterDiscord store and the Vencord plugin list, and known copycat repositories are blocked.
-- **Updated daily:** stars, downloads and dates are refreshed by a script.
+- **190+ clients, mods and tools:** Windows, macOS, Linux, phones, terminals, consoles, and an archive of old projects.
+- **Updated daily:** a script refreshes stars and dates and adds new clients it finds on GitHub.
+- **Not listed yet?** [Suggest your project](../../issues/new?template=add.yml).
 
 > [!WARNING]
-> Client mods are against Discord's Terms of Service, so you use them at your own risk. ⚠️ marks entries that carry more risk than usual.
+> Client mods are against Discord's Terms of Service, so you use them at your own risk. ⚠️ marks entries that carry more risk than usual, 🤖 marks projects added by the script that nobody has reviewed yet.
 > This project is not affiliated with Discord. Being listed here is not a security audit.
 
 ## Contents
 
-[Client mods](#client-mods) · [Alternative clients](#alternative-clients) · [Themes](#themes) · [Chat](#chat-and-messages) · [Voice](#voice-and-streaming) · [Interface](#interface) · [Media](#images-and-media) · [Notifications](#notifications) · [Servers](#servers-and-channels) · [Privacy](#privacy) · [Status](#status-and-activity) · [Friends](#friends-and-members) · [Emoji](#emoji-and-stickers) · [Shortcuts](#shortcuts-and-search) · [Developers](#for-developers)
+[Client mods](#client-mods) · [Alternative clients](#alternative-clients) · [Installers](#installers-and-tools) · [Archive](#archive) · [Themes](#themes) · [Chat](#chat-and-messages) · [Voice](#voice-and-streaming) · [Interface](#interface) · [Media](#images-and-media) · [Notifications](#notifications) · [Servers](#servers-and-channels) · [Privacy](#privacy) · [Status](#status-and-activity) · [Friends](#friends-and-members) · [Emoji](#emoji-and-stickers) · [Shortcuts](#shortcuts-and-search) · [Developers](#for-developers)
 
 These tables show a selection. The full list is in the [catalog](https://mak74ik.github.io/awesome-discord-mods).
 
@@ -23,25 +25,224 @@ These tables show a selection. The full list is in the [catalog](https://mak74ik
 
 | Name | Stars | Platforms | About |
 |---|--:|---|---|
-| [Vencord](https://github.com/Vendicated/Vencord) | 14855 | windows, macos, linux, web | Plugins are built in and switched on in settings. Loads BetterDiscord themes. |
-| [BetterDiscord](https://github.com/BetterDiscord/BetterDiscord) | 9374 | windows, macos, linux | Has its own store of plugins and themes that you install one by one. |
-| [Aliucord](https://github.com/Aliucord/Aliucord) | 4961 | android | A mod for the Discord Android app, with plugins. |
-| [OpenAsar](https://github.com/GooseMod/OpenAsar) | 3035 | windows, macos, linux | Open-source replacement for part of the official desktop app (app.asar). |
-| [Equicord](https://github.com/Equicord/Equicord) | 1961 | windows, macos, linux, web | A Vencord fork with a larger set of plugins. |
-| [shelter](https://github.com/uwu/shelter) | 667 | windows, macos, linux | A lightweight mod with its own plugins. |
-| [moonlight](https://github.com/moonlight-mod/moonlight) | 361 | windows, macos, linux | A smaller mod built around extensions. |
+| [Vencord](https://github.com/Vendicated/Vencord) | 14855 | Windows, macOS, Linux, Web | Plugins are built in and switched on in settings. Loads BetterDiscord themes. |
+| [BetterDiscord](https://github.com/BetterDiscord/BetterDiscord) | 9374 | Windows, macOS, Linux | Has its own store of plugins and themes that you install one by one. |
+| [Aliucord](https://github.com/Aliucord/Aliucord) | 4961 | Android | A mod for the Discord Android app, with plugins. |
+| [OpenAsar](https://github.com/GooseMod/OpenAsar) | 3035 | Windows, macOS, Linux | Open-source replacement for part of the official desktop app (app.asar). |
+| [Equicord](https://github.com/Equicord/Equicord) | 1961 | Windows, macOS, Linux, Web | A Vencord fork with a larger set of plugins. |
+| [Revenge](https://github.com/revenge-mod/revenge-bundle) | 1752 | Android | Continues Bunny on Android, with plugins, themes and fonts. |
+| [Sunbird](https://github.com/sunbird-tools/sunbird) | 1737 | Windows, macOS, Linux, Android, iOS | Plugins and themes for Phoenix, Discord's new native client. |
+| [Kettu](https://github.com/C0C0B01/Kettu) | 680 | Android, iOS | Continues Bunny on Android and iOS; works with or without root on Android. |
+| [shelter](https://github.com/uwu/shelter) | 667 | Windows, macOS, Linux | A lightweight mod with its own plugins. |
+| [moonlight](https://github.com/moonlight-mod/moonlight) | 361 | Windows, macOS, Linux | A smaller mod built around extensions. |
+| [Valenced](https://github.com/Valenced/valenced) | 342 | Android, iOS | Plugins, themes, fonts and icons for the mobile app. |
+| [Endcord](https://github.com/Endcord/Endcord) | 300 | Windows, macOS, Linux, Web | A Vencord fork that adds plugins and themes to the official app. |
+| [rain](https://github.com/ra1ncord/rain) | 236 | Android, iOS | A lightweight mobile mod, currently in beta. |
+| [Unbound](https://github.com/marioparaschiv/unbound) | 193 | Android, iOS | Plugins, themes, fonts and icon packs for the official mobile app. |
+| [ShiggyCord](https://github.com/kmmiio99o/ShiggyCord) | 150 | Android, iOS | A Discord client based on Kettu! |
+| [Endcord Mobile](https://github.com/Endcord/endcord-mobile) | 82 | Android, iOS | Endcord’s mobile client mod for Discord, with plugins and themes. |
+| [PhoeCord](https://github.com/Nanda070/phoecord) | 63 | Windows, macOS, Linux | A Phoenix mod loader with plugins modelled on Vencord's. |
+| [wintry](https://github.com/amsryq/wintry) | 50 | Android, iOS | An (experimental) Discord mod built with simplicity and a seamless experience in mind. |
+| [VencordPlus](https://github.com/StupidityDB/VencordPlus) | 41 | Windows, macOS, Linux | The best Discord client mod |
+| [Voxi](https://github.com/ApexTeamPL/voxi-bundle) | 37 | Android, iOS | The cattiest Discord client now for phones! A fork of Revenge Classic. |
+| [linecord](https://github.com/rniii/linecord) | 30 | Android, iOS | WIP Discord RN client mod |
+| [BetterEquicord](https://github.com/Pharaoh2k/BetterEquicord) | 15 | Windows, macOS, Linux | BetterEquicord - Equicord with BetterDiscord plugins support. The Ultimate Discord client |
 
 ### Alternative clients
 
 | Name | Stars | Platforms | About |
 |---|--:|---|---|
-| [Vesktop](https://github.com/Vencord/Vesktop) | 8727 | windows, macos, linux | A separate Discord app with Vencord inside and better Linux support. |
-| [discordo](https://github.com/ayn2op/discordo) | 5930 | windows, macos, linux | Discord in your terminal. ⚠️ |
-| [Legcord](https://github.com/Legcord/Legcord) | 3528 | windows, macos, linux | A lightweight custom client with themes and plugins. |
-| [Dorion](https://github.com/SpikeHD/Dorion) | 2823 | windows, macos, linux | A tiny client with fast startup, themes and plugins. |
-| [WebCord](https://github.com/SpacingBat3/WebCord) | 2458 | windows, macos, linux | An Electron client that works without the Discord API. |
-| [Abaddon](https://github.com/uowuo/abaddon) | 2231 | windows, macos, linux | A native C++ and GTK client with voice support. ⚠️ |
-| [GoofCord](https://github.com/Milkshiift/GoofCord) | 1026 | windows, macos, linux | A highly configurable client focused on privacy. |
+| [Vesktop](https://github.com/Vencord/Vesktop) | 8727 | Windows, macOS, Linux | A separate Discord app with Vencord inside and better Linux support. |
+| [discordo](https://github.com/ayn2op/discordo) | 5930 | Windows, macOS, Linux | Discord in your terminal. ⚠️ |
+| [Legcord](https://github.com/Legcord/Legcord) | 3528 | Windows, macOS, Linux | A lightweight custom client with themes and plugins. |
+| [Dorion](https://github.com/SpikeHD/Dorion) | 2823 | Windows, macOS, Linux | A tiny client with fast startup, themes and plugins. |
+| [Swiftcord](https://github.com/SwiftcordApp/Swiftcord) | 2754 | macOS, iOS | A native SwiftUI client for Mac and iPad. ⚠️ |
+| [Serein](https://github.com/ViceVerse-cz/Serein) | 2464 | Windows, macOS, Linux | A lightweight native client written in Rust. ⚠️ |
+| [WebCord](https://github.com/SpacingBat3/WebCord) | 2458 | Windows, macOS, Linux | An Electron client that works without the Discord API. |
+| [Discord Messenger](https://github.com/DiscordMessenger/dm) | 2323 | Windows | Runs on old Windows versions, down to Windows 2000. ⚠️ |
+| [Abaddon](https://github.com/uowuo/abaddon) | 2231 | Windows, macOS, Linux | A native C++ and GTK client with voice support. ⚠️ |
+| [Dissent](https://github.com/diamondburned/dissent) | 1884 | Linux, Windows | A small GTK4 client made for Linux desktops, formerly gtkcord4. ⚠️ |
+| [Concord](https://github.com/chojs23/concord) | 1737 | Windows, macOS, Linux | A terminal client in Rust with voice playback. ⚠️ |
+| [DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) | 1516 | Windows, macOS, Linux | A patched version of Discord, with bot login & Vencord support |
+| [RustCord](https://github.com/VRonGitHub/RustCord) | 1177 | Windows, macOS, Linux | A native Rust client that looks like Discord, without a browser engine. ⚠️ |
+| [Donacord](https://github.com/donacord/donacord) | 1058 | Windows, macOS, Linux | A terminal client in Python with its own extensions. ⚠️ |
+| [GoofCord](https://github.com/Milkshiift/GoofCord) | 1026 | Windows, macOS, Linux | A highly configurable client focused on privacy. |
+| [Equibop](https://github.com/Equicord/Equibop) | 846 | Windows, macOS, Linux | A Vesktop fork with Equicord already inside. |
+| [Vendroid](https://github.com/Vencord/Vendroid) | 812 | Android | Vencord Android app |
+| [Yapfast](https://github.com/yapfast/yapfast) | 588 | Windows, Linux | A low-memory native client with voice, video and screen sharing. ⚠️ |
+| [Discord Lite](https://github.com/dosdude1/discord-lite) | 565 | macOS | An ultra-lightweight native Discord client for vintage and modern Mac OS ⚠️ |
+| [discord-j2me](https://github.com/gtrxAC/discord-j2me) | 456 | Other |  OLD  Discord client for Java ME (MIDP 1.0 & 2.0) devices ⚠️ |
+| [purple-discord](https://github.com/EionRobb/purple-discord) | 438 | Windows, Linux | A plugin that connects Pidgin to Discord. ⚠️ |
+| [Unicord](https://github.com/UnicordDev/Unicord) | 415 | Windows | A native client for Windows 10 and Windows 10 Mobile. ⚠️ |
+| [Paicord](https://github.com/llsc12/Paicord) | 356 | macOS, iOS | A native Swift client, still in development. ⚠️ |
+| [larperCord](https://github.com/RshaCuDeVidro/larperCord) | 328 | Windows | A native Discord client of about 100~ MB RAM, whose entire interface is a theme file. ⚠️ |
+| [gravecord](https://github.com/LoreanXavier/gravecord) | 247 | Windows | A native Rust client with Vencord and Equicord plugins built in. ⚠️ |
+| [Acheron](https://github.com/ouwou/acheron) | 226 | Windows, macOS, Linux | A C++ and Qt client with voice, tabs and several accounts. ⚠️ |
+| [Datcord](https://github.com/gamingdoom/datcord) | 193 | Windows, macOS, Linux | A privacy-minded client built on Firefox instead of Chromium. |
+| [scope](https://github.com/scopeclient/scope) | 189 | Windows, macOS, Linux | discord client for power users ⚠️ |
+| [Lampcord](https://github.com/l6t9/Lampcord) | 188 | Windows, macOS, Linux, Android, iOS | A Material 3 client for phones and desktop, in beta. ⚠️ |
+| [SakuraCord](https://github.com/SakuraCordApp/SakuraCord) | 186 | macOS | A native SwiftUI client for macOS. ⚠️ |
+| [discord-PWA](https://github.com/NeverDecaf/discord-PWA) | 179 | Web | Opens the web version of Discord in its own window through a Chromium browser. |
+| [naticord](https://github.com/Naticord/naticord) | 172 | Windows | Naticord is a Discord client focused on bringing the best experience possible natively. ⚠️ |
+| [Qtcord](https://github.com/mak448a/Qtcord) | 166 | Windows, macOS, Linux | A lightweight client written in Python and Qt. ⚠️ |
+| [DiscordSwiftUI](https://github.com/pranavkarthik10/DiscordSwiftUI) | 148 | macOS, iOS | A SwiftUI-based client for Discord ⚠️ |
+| [TriCord](https://github.com/2b-zipper/TriCord) | 143 | Consoles | Discord on a Nintendo 3DS. ⚠️ |
+| [Stossycord](https://github.com/Stossycord/Stossycord) | 126 | iOS | A native Swift client for iPhone and iPad, in beta. ⚠️ |
+| [Discord Bot Client (2022)](https://github.com/ChrisEric1/ChrisEric1.GitHub.io) | 124 | Windows, macOS, Linux, Android | Discord Bot Client - Login to Discord with a Bot Token (2022 - 2026) |
+| [Litecord](https://github.com/Ak4ai/Litecord) | 116 | Windows | 🚀 Ultra-lightweight, high-performance native Discord client in Rust for gamers (  0.1% CPU, ~32MB RAM,… ⚠️ |
+| [rdircd](https://github.com/mk-fg/reliable-discord-client-irc-daemon) | 100 | Linux | Reliable Discord-client IRC-server Daemon (rdircd) - tool to use Discord via IRC client ⚠️ |
+| [Astra](https://github.com/Flaim92/astra-ds) | 86 | Windows | Клиент Discord на C: ~3 МБ памяти и 0% процессора в простое, 86% функций Discord. Голос с E2EE, ветки,… ⚠️ |
+| [bottyclient](https://github.com/TudbuT/bottyclient) | 78 | Windows, macOS, Linux | A slim Discord client with many cool features including less network traffic which supports bot tokens, but… ⚠️ |
+| [Discord Classic (continued)](https://github.com/TorutheRedFox/iOS-Discord-Classic) | 76 | iOS | Discord client for iOS 5-6 but fixed up a bit. ⚠️ |
+| [LemonCord](https://github.com/japandotorg/LemonCord) | 75 | Windows, macOS, Linux | A fast & light weight Discord Client made with love using the Rust programming language. |
+| [Discord-WearOS](https://github.com/Zaffox/Discord-WearOS) | 61 | Other | Discord For WearOS ⚠️ |
+| [DiscordBSD](https://github.com/SrWither/DiscordBSD) | 59 | Other | an attempt at a native discord client for FreeBSD |
+| [Talk32](https://github.com/DoaJCBlogger/Talk32) | 57 | Windows | A lightweight unofficial Discord client ⚠️ |
+| [Kori (Discord4KaiOS)](https://github.com/cyan-2048/Discord4KaiOS) | 54 | Other | Unofficial Discord Client for KaiOS made using SolidJS ⚠️ |
+| [MaiCord](https://github.com/maj113/MaiCord) | 52 | Windows, Linux, Android | Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++… ⚠️ |
+| [discord-wap](https://github.com/gtrxAC/discord-wap) | 50 | Other, Web | Discord client for old mobile browsers with Wireless Application Protocol 1.x support ⚠️ |
+| [dcord](https://github.com/abhi245y/dcord) | 46 | Consoles | Native Unofficial Discord client for Jailbroken PS5 ⚠️ |
+| [Purplecord](https://github.com/DiscordMessenger/Purplecord) | 42 | iOS | iOS 3 Discord client based on Discord Messenger. ⚠️ |
+| [molly-terminal](https://github.com/ploglabs/molly-terminal) | 40 | macOS, Linux | Terminal-native realtime chat client for Discord with keyboard shortcuts, slash commands, and a clean TUI ⚠️ |
+| [Cressida](https://github.com/Ly-sec/Cressida) | 32 | Linux | A native discord client, written in C++ ⚠️ |
+| [Endcord Desktop](https://github.com/Endcord/EndcordDesktop) | 31 | Windows, macOS, Linux | Endcord’s own lightweight desktop app for Discord. |
+| [Discofi](https://github.com/gtrxAC/Discofi) | 29 | Other | Discord client for legacy Java devices (Nokia/Sony Ericsson J2ME version) ⚠️ |
+| [EveryDiscord](https://github.com/gaouservbf/EveryDiscord) | 28 | Windows | Simple, Fast, Reliable and Native way to use Discord on Windows XP ⚠️ |
+| [oxidecord](https://github.com/s1099/oxidecord) | 27 | Windows, macOS, Linux | Blazing-fast native discord client built with gpui ⚠️ |
+| [Discofi for Android](https://github.com/gtrxAC/Discofi-Android) | 25 | Android | Discord client for legacy Java devices (Android version) ⚠️ |
+| [Cordless (PS Vita)](https://github.com/Brendonm17/Cordless) | 25 | Consoles | Unofficial Discord Client for PS Vita ⚠️ |
+| [vimcord](https://github.com/YetAnotherMechanicusEnjoyer/vimcord) | 21 | Linux | A Terminal UI Discord Client in Rust ⚠️ |
+| [kind](https://github.com/txtsd/kind) | 16 | Windows, macOS, Linux | kind is a native cross-platform Discord client written in C++ and Qt from scratch ⚠️ |
+| [Updated-Aerochat](https://github.com/Maxokie/Updated-Aerochat) | 13 | Windows | Native rewrite of Aerochat, a WLM 09 themed Discord client ⚠️ |
+| [diskcord](https://github.com/kolejker/diskcord) | 13 | Web | web discord client for old devices ⚠️ |
+| [Sailcord](https://github.com/roundedrectangle/SailDiscord) | 12 | Other | A SailfishOS Discord client ⚠️ |
+| [IMDiscord](https://github.com/hiddenFSBuser/IMDiscord) | 11 | Windows | Кастомный дискорд клиент ⚠️ |
+| [Fshcord](https://github.com/fsh-org/Fshcord) | 3 | Web | Open and light-weight alternative discord client. ⚠️ |
+| [AeroCord](https://github.com/VerityOfficial/AeroCord) | 0 | Windows | A new Discord client made specifically for older versions of Microsoft Windows. ⚠️ |
+
+### Installers and tools
+
+| Name | Stars | Platforms | About |
+|---|--:|---|---|
+| [BetterDiscord Installer](https://github.com/BetterDiscord/Installer) | 1818 | Windows, macOS, Linux | A simple standalone program which automates the installation, removal and maintenance of BetterDiscord. |
+| [Revenge Manager](https://github.com/revenge-mod/revenge-manager) | 766 | Android | 🤖 Application to use Revenge on Android |
+| [Aliucord Manager](https://github.com/Aliucord/Manager) | 747 | Android | The new way to install Aliucord – in a user-friendly way |
+| [Vencord Installer](https://github.com/Vencord/Installer) | 635 | Windows, macOS, Linux | A cross platform gui/cli app for installing Vencord |
+| [nixcord](https://github.com/4evy/nixcord) | 402 | Linux, macOS | One Nix config for all of your Discord clients, mods, plugins, and themes. |
+| [betterdiscordctl](https://github.com/bb010g/betterdiscordctl) | 362 | Linux | A utility for managing BetterDiscord on Linux. |
+| [Orbolay](https://github.com/SpikeHD/Orbolay) | 212 | Windows, macOS, Linux | Quick, small, performant, multi-platform Discord overlay alternative, for every client |
+| [ripcord-community-fix](https://github.com/geniiii/ripcord-community-fix) | 197 | Windows | Community-made patch for Ripcord |
+| [Valenced Manager](https://github.com/Valenced/valenced-manager) | 193 | Android | Install and update Valenced on Android. A client modification for Discord mobile. |
+| [Discord-Modloader](https://github.com/MeguminSama/Discord-Modloader) | 37 | Windows, Linux | Load Discord Client Mods like Vencord/Moonlight without modifying any files! |
+| [sheltupdate](https://github.com/uwu/sheltupdate) | 26 | Windows, macOS, Linux | A GooseUpdate fork for simple and reliable injection of shelter and other Discord client mods |
+
+### Archive
+
+Archived, or no updates for two years. They may not work any more.
+
+<details><summary>Show (97)</summary>
+
+| Name | Stars | Platforms | About |
+|---|--:|---|---|
+| [Bunny](https://github.com/bunny-mod/Bunny) | 1744 | Android, iOS | A Discord mobile app client modification. |
+| [cordless](https://github.com/Bios-Marcel/cordless) | 1691 | Windows, macOS, Linux | The Discord terminal client you never knew you wanted. ⚠️ |
+| [Vendetta](https://github.com/vendetta-mod/Vendetta) | 1464 | Android, iOS | A mod for Discord's mobile apps. |
+| [OpenCord](https://github.com/MateriiApps/OpenCord) | 1299 | Android | An open-source Material You implementation of the Discord Android app ⚠️ |
+| [BetterDiscord (original)](https://github.com/Jiiks/BetterDiscordApp) | 1265 | Windows, macOS | Better Discord App enhances Discord desktop app with new features. |
+| [powercord](https://github.com/powercord-org/powercord) | 1188 | Windows, macOS, Linux | A lightweight @discord client mod focused on simplicity and performance. |
+| [discord-screenaudio](https://github.com/maltejur/discord-screenaudio) | 1049 | Linux | A custom discord client that supports streaming with audio on Linux. |
+| [replugged](https://github.com/replugged-org/replugged) | 724 | Windows, macOS, Linux | A lightweight Discord client mod focused on simplicity and performance. |
+| [BeautifulDiscord](https://github.com/leovoel/BeautifulDiscord) | 715 | Windows, macOS, Linux | Adds custom CSS support to Discord. |
+| [discord-bot-client](https://github.com/samuelscheit/discord-bot-client) | 691 | Windows, macOS, Linux | A patched version of discord, with bot login support |
+| [gtkcord3](https://github.com/diamondburned/gtkcord3) | 611 | Linux | A Gtk3 Discord client in Golang ⚠️ |
+| [Discline](https://github.com/mitchweaver/Discline) | 565 | macOS, Linux | 🐍 A terminal Discord client that you can actually use. ⚠️ |
+| [Aerochat](https://github.com/not-nullptr/Aerochat) | 541 | Windows | Native rewrite of Aerochat, a WLM 09 themed Discord client ⚠️ |
+| [VendroidEnhanced](https://github.com/nin0-dev/VendroidEnhanced) | 419 | Android | VendroidEnhanced is a fork of Vendroid, a custom client for Discord that loads the mobile website and injects… |
+| [accord](https://github.com/tealbathingsuit/accord) | 418 | macOS | a discord client for modern macs ⚠️ |
+| [Quarrel](https://github.com/WindowsAppCommunity/Quarrel) | 360 | Windows, Consoles | Quarrel is a Discord client for Windows and Xbox that aims to bring voice chat to Xbox and improved support… ⚠️ |
+| [oxicord](https://github.com/linuxmobile/oxicord) | 328 | Windows, macOS, Linux | Forged Discord TUI. Vim-fluid navigation, O(1) message geometry, and inline images. Crafted in Rust for the… ⚠️ |
+| [bitlbee-discord](https://github.com/sm00th/bitlbee-discord) | 301 | Linux | Bitlbee plugin for Discord (http://discordapp.com) ⚠️ |
+| [BTLoader](https://github.com/CloudySn0w/BTLoader) | 227 | iOS | 💧 BTLoader! The Future For iOS. |
+| [EnhancedDiscord](https://github.com/joe27g/EnhancedDiscord) | 217 | Windows, macOS, Linux | A lightweight Discord client mod. |
+| [discocss](https://github.com/mlvzk/discocss) | 212 | macOS, Linux | A tiny Discord css-injector for Linux and MacOS. |
+| [AliucordRN](https://github.com/Aliucord/AliucordRN) | 212 | Android | Aliucord rewrite for the new Discord React Native app |
+| [discord-qt](https://github.com/ruslang02/discord-qt) | 209 | Windows, macOS, Linux | Discord client powered by Node.JS and Qt Widgets. ⚠️ |
+| [Revenge Next](https://github.com/revenge-mod/revenge-bundle-next) | 196 | Android | 👊 Discord, your way. Revenge is a client modification for Discord Android. |
+| [weechat-discord](https://github.com/terminal-discord/weechat-discord) | 189 | macOS, Linux | Weechat plugin for Discord support - https://weechat.org/ https://discord.com/ ⚠️ |
+| [Voxa](https://github.com/voxa-org/Voxa) | 188 | macOS | A sleek, native (WebKit) macOS Discord client built with SwiftUI. Fast, lightweight, and designed for… |
+| [crocodile](https://github.com/tbodt/crocodile) | 188 | Other | Discord client for TempleOS ⚠️ |
+| [terminal-discord](https://github.com/xynxynxyn/terminal-discord) | 170 | Windows, macOS, Linux | NOT MAINTAINED Simple terminal client for discord with a minimal look and UI ⚠️ |
+| [Fast-Discord](https://github.com/EnyoYoen/Fast-Discord) | 162 | Windows, macOS, Linux | A new Discord client made in C++ and Qt ⚠️ |
+| [discord-tauri](https://github.com/DiscordTauri/discord-tauri) | 151 | Windows, macOS, Linux | A lightweight Discord wrapper made in Tauri |
+| [discord-sandboxed](https://github.com/khlam/discord-sandboxed) | 126 | Windows, macOS, Linux | Alternative electron-based Discord client with custom telemetry blocker and privacy-focused push-to-talk. |
+| [disrust](https://github.com/DvorakDwarf/disrust) | 122 | Linux | A discord TUI client written entirely in Rust ⚠️ |
+| [ToastCord](https://github.com/lhitori/ToastCord) | 101 | Windows, macOS, Linux | 👾 A Terminal UI for Discord (deprecated) ⚠️ |
+| [Treecord](https://github.com/Treecord/Treecord) | 94 | Android | A modded Discord client for Android |
+| [Unofficial-Discord-3DS-Client](https://github.com/yourWaifu/Unofficial-Discord-3DS-Client) | 91 | Consoles | A simple unofficial Discord client to use as an example ⚠️ |
+| [Droidcord](https://github.com/leap0x7b/Droidcord) | 75 | Android | A Discord client for old Android  4.x devices. (Discontinued, use https://github.com/gtrxAC/Discofi-Android… ⚠️ |
+| [Pyoncord](https://github.com/pyoncord/poc) | 73 | Android, iOS | A proof-of-concept Discord mobile client mod to allow lazy-loading Metro modules, achieving less mod loading… |
+| [gord](https://github.com/gord-project/gord) | 72 | Windows, macOS, Linux | The Discord terminal client you never knew you wanted. ⚠️ |
+| [dline](https://github.com/NatTupper/dline) | 64 | Linux | A feature-rich terminal discord client ⚠️ |
+| [Suncord](https://github.com/verticalsync/Suncord) | 61 | Windows, macOS, Linux | A fork of Vencord. |
+| [VitaCord](https://github.com/devingDev/VitaCord) | 60 | Consoles | Client for discord on Vita ⚠️ |
+| [DisCpp](https://github.com/SeungheonOh/DisCpp) | 51 | Linux | keyboard-centric Discord client written in C++ ⚠️ |
+| [cyclone](https://github.com/slice/cyclone) | 50 | macOS | native bespoke discord client for macs ⚠️ |
+| [Ripcord patcher](https://github.com/geniiii/patcher) | 48 | Windows | Ripcord binary patcher |
+| [unofficial-discord-client](https://github.com/Coding-Bunker/unofficial-discord-client) | 48 | Windows, Linux | Unofficial client for discord build in C++ with Qt. ⚠️ |
+| [3DiScord](https://github.com/cheuble/3DiScord) | 45 | Consoles | A Discord client for the Nintendo 3DS ⚠️ |
+| [mirdorph](https://github.com/ranchester2/mirdorph) | 44 | Linux | Mirdorph Discord client (mirror of https://gitlab.gnome.org/ranchester/mirdorph) ⚠️ |
+| [rustCord (Pake)](https://github.com/ulughann/rustCord) | 43 | Windows, macOS, Linux | Tiny (5MiB) Discord client built with Pake/Tauri. |
+| [BetterVencord](https://github.com/Davilarek/Vencord) | 42 | Windows, macOS, Linux | The cutest Discord client mod + BD plugin support (codenamed BetterVencord) |
+| [WebCord (Go)](https://github.com/iamtraction/WebCord) | 42 | Windows, macOS, Linux | WebCord is a Discord client that uses WebView to bring Discord's webapp to Desktop for a lightweight Discord… |
+| [aero](https://github.com/aero-mod/aero) | 39 | Windows, macOS, Linux | A next-generation Discord mod empowering users and developers alike. |
+| [Discord Classic](https://github.com/cellomonster/iOS-Discord-Classic) | 39 | iOS | Big Ball of Mud. discord client for iOS 5-6. ⚠️ |
+| [NXCord](https://github.com/Grarak/NXCord) | 38 | Consoles | Unofficial discord client for the Nintendo Switch ⚠️ |
+| [Velocity](https://github.com/Velocity-Discord/Velocity) | 33 | Windows, macOS, Linux | Velocity is a Discord Client modification that allows you to extend discord's functionality and capabilities. |
+| [bdbuilder](https://github.com/BetterDiscordBuilder/bdbuilder) | 32 | Windows, macOS, Linux | Simpler version of Ittai for only BD. |
+| [bound](https://github.com/bound-mod/bound) | 29 | Android, iOS | Discord mobile client aimed at providing the user no control, instability and zero customizability. |
+| [Pesterchum-Discord](https://github.com/henry232323/Pesterchum-Discord) | 29 | Windows | A Discord client mimicking the Pesterchum chat client from Homestuck, Uses a lot of code from my Pesterchum… ⚠️ |
+| [Crycord](https://github.com/GeopJr/Crycord) | 28 | Windows, macOS, Linux | A Discord Client modification with plugins. Uses BeautifulDiscord's CSS injector. |
+| [discord-curses](https://github.com/RX14/discord-curses) | 28 | Linux | Terminal-based discord client (abandoned) ⚠️ |
+| [discord-symbian](https://github.com/ruslang02/discord-symbian) | 27 | Other | A Discord client for Symbian^3 devices. ⚠️ |
+| [FeatherCord](https://github.com/OfficiallySp/FeatherCord) | 25 | Windows, macOS, Linux | FeatherCord is a lightweight alternative to the Discord client |
+| [kaicord](https://github.com/diamondburned/kaicord) | 25 | Other | Minimal Discord client for KaiOS 3.x. ⚠️ |
+| [Sunroof](https://github.com/verticalsync/Sunroof) | 24 | Windows, macOS, Linux | A fork of Vesktop |
+| [DiscordGB](https://github.com/JohnyTheCarrot/DiscordGB) | 23 | Consoles | A pretend Discord client for the Nintendo GameBoy. ⚠️ |
+| [disco](https://github.com/henesy/disco) | 22 | Other | Discord client for 9front ⚠️ |
+| [VitaCord-Reboot](https://github.com/WeegeeDEVELOPER/VitaCord-Reboot) | 21 | Consoles | Client for discord on Vita ⚠️ |
+| [ittai](https://github.com/Kyza/ittai) | 20 | Windows, macOS, Linux | Ittai is a plugin builder for Discord client mods. Which ones? Yes. |
+| [switchcord](https://github.com/vbe0201/switchcord) | 20 | Consoles | An unofficial Discord client for the Nintendo Switch console. (WIP) ⚠️ |
+| [DiscordFlex](https://github.com/ZenithRogue/DiscordFlex) | 20 | Web | A custom built Discord web client ⚠️ |
+| [ChimeraCord](https://github.com/RoboChimera/ChimeraCord) | 19 | Linux, Other | A functional but elegant unofficial Discord client for freeBSD, that aims for feature-parity with the… |
+| [crcophony](https://github.com/freyamade/crcophony) | 19 | Linux | Fast, neat discord TUI written in Crystal ⚠️ |
+| [HolyMod](https://github.com/HolyMod/HolyMod) | 17 | Windows, macOS, Linux | A lightweight client mod focused on simplicity and performance. |
+| [VencordAutoPatcher](https://github.com/fishwaree/VencordAutoPatcher) | 16 | Windows | A tool that auto-runs with your Windows that auto-patches your Discord client. |
+| [DiscordLauncher](https://github.com/Zyrenth/DiscordLauncher) | 15 | Windows | Ever wanted to go back to the old versions of Discord? Not a problem, go back as early as 2019 using this… |
+| [Legcord Legacy](https://github.com/Legcord/Legacy) | 14 | Windows, macOS | Discord client for Windows 7 and Mac OS X |
+| [Discord-BSD](https://github.com/realffqq/Discord-BSD) | 14 | Other | A native Discord client for FreeBSD, made with Electron |
+| [10cord](https://github.com/mcxiv/10cord) | 14 | Windows, macOS, Linux | 10cord is an alternative Discord client. It runs entirely in your terminal. ⚠️ |
+| [unbound-desktop](https://github.com/unbound-desktop/unbound-desktop) | 13 | Windows, macOS, Linux | A discord client aimed at giving the user control, stability, a beautiful appearance, and freeing them from… |
+| [hykord](https://github.com/xhyrom/hykord) | 12 | Windows, macOS, Linux | My @discord client modification |
+| [discordterm](https://github.com/rustbaeceans/discordterm) | 12 | Linux | Terminal discord client. nwHacks 2018 ⚠️ |
+| [A-client-for-Discord-for-3DS](https://github.com/XeathJP/A-client-for-Discord-for-3DS) | 12 | Consoles | Applications that can use discord on 3DS ⚠️ |
+| [PS2Discord](https://github.com/DanielSant0s/PS2Discord) | 12 | Consoles | A Discord client for the PlayStation 2. ⚠️ |
+| [DiscordInjections](https://github.com/Ratismal/DiscordInjections) | 11 | Windows, macOS, Linux | Injects CSS and JS into the Discord client. |
+| [ncdc](https://github.com/n0la/ncdc) | 11 | Linux | ncurses based discord client ⚠️ |
+| [concord (Qt5)](https://github.com/volatide/concord) | 10 | Linux | (really WIP) Discord client made in Qt5 ⚠️ |
+| [micro-discord](https://github.com/soukouki/micro-discord) | 6 | Linux | Simple discord client (not use javascript) ⚠️ |
+| [NativeCord](https://github.com/andre4ik3/NativeCord) | 5 | macOS | "Native" macOS Discord client ⚠️ |
+| [2018Cord](https://github.com/OldCord-Client/2018Cord) | 4 | Windows | The official 2018cord installer |
+| [discord-ppc](https://github.com/vistafan12/discord-ppc) | 4 | Other | Discord version for PowerPC architecture. |
+| [Minicord](https://github.com/thehatkid/Minicord) | 4 | Windows | Minimal lightweight Discord user client on C++ ⚠️ |
+| [Rikka](https://github.com/rikka-org/Rikka) | 3 | Windows, macOS, Linux | Free as in freedom client mod. |
+| [DrDiscord](https://github.com/Dr-Discord/DrDiscord) | 3 | Windows | Official repo for Discord Re-envisioned. ("DrDiscord" is short for "Discord Re-envisioned") |
+| [Harmony](https://github.com/hlafaille/Harmony) | 3 | Windows, macOS, Linux | A Java-based Discord client. No longer works. ⚠️ |
+| [MiniCord (Python)](https://github.com/OJddJO/MiniCord) | 3 | Windows | A minimalist Discord Client ⚠️ |
+| [discorder](https://github.com/lexffe/discorder) | 3 | Windows, macOS, Linux | Command line discord client ⚠️ |
+| [protocord](https://github.com/diamondburned/protocord) | 3 | Linux | A prototype CLI for a tiny Discord client. ⚠️ |
+| [discord-aos](https://github.com/ruslang02/discord-aos) | 3 | Other | Discord client for Sailfish OS ⚠️ |
+
+</details>
 
 ### Themes
 
@@ -257,6 +458,8 @@ These tables show a selection. The full list is in the [catalog](https://mak74ik
 | [ConsoleJanitor](https://vencord.dev/plugins/ConsoleJanitor) | Vencord | built in | Disables annoying console messages/errors |
 
 <!-- list:end -->
+
+Looking for projects outside GitHub? See [Discord3rdparties](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties), which also helped us find some of the older clients.
 
 ## Contributing
 
