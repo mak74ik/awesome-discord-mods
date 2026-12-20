@@ -31,9 +31,9 @@ These tables show a selection. The full list is in the [catalog](https://mak74ik
 | [BetterDiscord](https://github.com/BetterDiscord/BetterDiscord) | 9374 | Windows, macOS, Linux | Has its own store of plugins and themes that you install one by one. |
 | [Aliucord](https://github.com/Aliucord/Aliucord) | 4961 | Android | A mod for the Discord Android app, with plugins. |
 | [OpenAsar](https://github.com/GooseMod/OpenAsar) | 3035 | Windows, macOS, Linux | Open-source replacement for part of the official desktop app (app.asar). |
-| [Equicord](https://github.com/Equicord/Equicord) | 1961 | Windows, macOS, Linux, Web | A Vencord fork with a larger set of plugins. |
+| [Equicord](https://github.com/Equicord/Equicord) | 1962 | Windows, macOS, Linux, Web | A Vencord fork with a larger set of plugins. |
 | [Revenge](https://github.com/revenge-mod/revenge-bundle) | 1752 | Android | Continues Bunny on Android, with plugins, themes and fonts. |
-| [Sunbird](https://github.com/sunbird-tools/sunbird) | 1737 | Windows, macOS, Linux, Android, iOS | Plugins and themes for Phoenix, Discord's new native client. |
+| [Sunbird](https://github.com/sunbird-tools/sunbird) | 1738 | Windows, macOS, Linux, Android, iOS | Plugins and themes for Phoenix, Discord's new native client. |
 | [Kettu](https://github.com/C0C0B01/Kettu) | 680 | Android, iOS | Continues Bunny on Android and iOS; works with or without root on Android. |
 | [shelter](https://github.com/uwu/shelter) | 667 | Windows, macOS, Linux | A lightweight mod with its own plugins. |
 | [moonlight](https://github.com/moonlight-mod/moonlight) | 361 | Windows, macOS, Linux | A smaller mod built around extensions. |
@@ -43,7 +43,7 @@ These tables show a selection. The full list is in the [catalog](https://mak74ik
 | [Unbound](https://github.com/marioparaschiv/unbound) | 193 | Android, iOS | Plugins, themes, fonts and icon packs for the official mobile app. |
 | [ShiggyCord](https://github.com/kmmiio99o/ShiggyCord) | 150 | Android, iOS | A Discord client based on Kettu! |
 | [Endcord Mobile](https://github.com/Endcord/endcord-mobile) | 82 | Android, iOS | Endcord’s mobile client mod for Discord, with plugins and themes. |
-| [PhoeCord](https://github.com/Nanda070/phoecord) | 63 | Windows, macOS, Linux | A Phoenix mod loader with plugins modelled on Vencord's. |
+| [PhoeCord](https://github.com/Nanda070/phoecord) | 64 | Windows, macOS, Linux | A Phoenix mod loader with plugins modelled on Vencord's. |
 | [wintry](https://github.com/amsryq/wintry) | 50 | Android, iOS | An (experimental) Discord mod built with simplicity and a seamless experience in mind. |
 | [VencordPlus](https://github.com/StupidityDB/VencordPlus) | 41 | Windows, macOS, Linux | The best Discord client mod |
 | [Voxi](https://github.com/ApexTeamPL/voxi-bundle) | 37 | Android, iOS | The cattiest Discord client now for phones! A fork of Revenge Classic. |
@@ -59,7 +59,7 @@ These tables show a selection. The full list is in the [catalog](https://mak74ik
 | [Legcord](https://github.com/Legcord/Legcord) | 3528 | Windows, macOS, Linux | A lightweight custom client with themes and plugins. |
 | [Dorion](https://github.com/SpikeHD/Dorion) | 2823 | Windows, macOS, Linux | A tiny client with fast startup, themes and plugins. |
 | [Swiftcord](https://github.com/SwiftcordApp/Swiftcord) | 2754 | macOS, iOS | A native SwiftUI client for Mac and iPad. ⚠️ |
-| [Serein](https://github.com/ViceVerse-cz/Serein) | 2464 | Windows, macOS, Linux | A lightweight native client written in Rust. ⚠️ |
+| [Serein](https://github.com/ViceVerse-cz/Serein) | 2465 | Windows, macOS, Linux | A lightweight native client written in Rust. ⚠️ |
 | [WebCord](https://github.com/SpacingBat3/WebCord) | 2458 | Windows, macOS, Linux | An Electron client that works without the Discord API. |
 | [Discord Messenger](https://github.com/DiscordMessenger/dm) | 2323 | Windows | Runs on old Windows versions, down to Windows 2000. ⚠️ |
 | [Abaddon](https://github.com/uowuo/abaddon) | 2231 | Windows, macOS, Linux | A native C++ and GTK client with voice support. ⚠️ |
@@ -71,7 +71,7 @@ These tables show a selection. The full list is in the [catalog](https://mak74ik
 | [GoofCord](https://github.com/Milkshiift/GoofCord) | 1026 | Windows, macOS, Linux | A highly configurable client focused on privacy. |
 | [Equibop](https://github.com/Equicord/Equibop) | 846 | Windows, macOS, Linux | A Vesktop fork with Equicord already inside. |
 | [Vendroid](https://github.com/Vencord/Vendroid) | 812 | Android | Vencord Android app |
-| [Yapfast](https://github.com/yapfast/yapfast) | 588 | Windows, Linux | A low-memory native client with voice, video and screen sharing. ⚠️ |
+| [Yapfast](https://github.com/yapfast/yapfast) | 589 | Windows, Linux | A low-memory native client with voice, video and screen sharing. ⚠️ |
 | [Discord Lite](https://github.com/dosdude1/discord-lite) | 565 | macOS | An ultra-lightweight native Discord client for vintage and modern Mac OS ⚠️ |
 | [discord-j2me](https://github.com/gtrxAC/discord-j2me) | 456 | Other |  OLD  Discord client for Java ME (MIDP 1.0 & 2.0) devices ⚠️ |
 | [purple-discord](https://github.com/EionRobb/purple-discord) | 438 | Windows, Linux | A plugin that connects Pidgin to Discord. ⚠️ |
@@ -130,7 +130,7 @@ These tables show a selection. The full list is in the [catalog](https://mak74ik
 | [Revenge Manager](https://github.com/revenge-mod/revenge-manager) | 766 | Android | 🤖 Application to use Revenge on Android |
 | [Aliucord Manager](https://github.com/Aliucord/Manager) | 747 | Android | The new way to install Aliucord – in a user-friendly way |
 | [Vencord Installer](https://github.com/Vencord/Installer) | 635 | Windows, macOS, Linux | A cross platform gui/cli app for installing Vencord |
-| [nixcord](https://github.com/4evy/nixcord) | 402 | Linux, macOS | One Nix config for all of your Discord clients, mods, plugins, and themes. |
+| [nixcord](https://github.com/4evy/nixcord) | 403 | Linux, macOS | One Nix config for all of your Discord clients, mods, plugins, and themes. |
 | [betterdiscordctl](https://github.com/bb010g/betterdiscordctl) | 362 | Linux | A utility for managing BetterDiscord on Linux. |
 | [Orbolay](https://github.com/SpikeHD/Orbolay) | 212 | Windows, macOS, Linux | Quick, small, performant, multi-platform Discord overlay alternative, for every client |
 | [ripcord-community-fix](https://github.com/geniiii/ripcord-community-fix) | 197 | Windows | Community-made patch for Ripcord |
@@ -256,7 +256,7 @@ Archived, or no updates for two years. They may not work any more.
 | [Discord+](https://betterdiscord.app/theme?id=209) | BetterDiscord, Vencord | 1.5M | A sleek, customizable Discord theme, inspired by Material |
 | [GGO Kirito](https://betterdiscord.app/theme?id=56) | BetterDiscord, Vencord | 1.2M | A theme with Kirito and Deathgun fighting in GGO (Gun Gale Online) |
 | [Frosted Glass](https://betterdiscord.app/theme?id=40) | BetterDiscord, Vencord | 1.1M | Display your picture of choice with adjustable blur and brightness. Dark theme is required. |
-| [Dark+](https://betterdiscord.app/theme?id=412) | BetterDiscord, Vencord | 987k | Highly customized dark and purple theme |
+| [Dark+](https://betterdiscord.app/theme?id=412) | BetterDiscord, Vencord | 988k | Highly customized dark and purple theme |
 | [Translucence](https://betterdiscord.app/theme?id=156) | BetterDiscord, Vencord | 928k | A translucent/frosted glass Discord theme |
 | [BasicBackground](https://betterdiscord.app/theme?id=45) | BetterDiscord, Vencord | 742k | Allows you to use a Background Image without greatly altering the basic Layout of Discord |
 | [DiscordNight](https://betterdiscord.app/theme?id=155) | BetterDiscord, Vencord | 632k | A dark and compact theme |
@@ -275,7 +275,7 @@ Archived, or no updates for two years. They may not work any more.
 | [HideDisabledEmojis](https://betterdiscord.app/plugin?id=188) | BetterDiscord | 808k | Hides disabled emojis from the emoji picker. Useful for non-nitro users. |
 | [NotificationSounds](https://betterdiscord.app/plugin?id=88) | BetterDiscord | 537k | Allows you to replace the native Sounds with custom Sounds |
 | [EditUsers](https://betterdiscord.app/plugin?id=76) | BetterDiscord | 376k | Allows you to locally edit Users |
-| [QuickMention](https://betterdiscord.app/plugin?id=93) | BetterDiscord | 355k | Adds a Mention Button to the Message Options Bar |
+| [QuickMention](https://betterdiscord.app/plugin?id=93) | BetterDiscord | 356k | Adds a Mention Button to the Message Options Bar |
 | [BetterSearch](https://vencord.dev/plugins/BetterSearch) | Vencord | built in | Allows you to use channel message search options that aren't normally available |
 | [CustomCommands](https://vencord.dev/plugins/CustomCommands) | Vencord | built in | Allows you to create custom slash commands / tags |
 | [FriendInvites](https://vencord.dev/plugins/FriendInvites) | Vencord | built in | Create and manage friend invite links via slash commands (/create friend invite, /view friend invites,… |
@@ -304,7 +304,7 @@ Archived, or no updates for two years. They may not work any more.
 
 | Name | For | Downloads | About |
 |---|---|--:|---|
-| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5685 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
+| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5686 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
 | [AlwaysExpandRoles](https://vencord.dev/plugins/AlwaysExpandRoles) | Vencord | built in | Always expands the role list in profile popouts |
 | [AlwaysAnimate](https://vencord.dev/plugins/AlwaysAnimate) | Vencord | built in | Animates anything that can be animated |
 | [BetterGifAltText](https://vencord.dev/plugins/BetterGifAltText) | Vencord | built in | Change GIF alt text from simply being 'GIF' to containing the gif tags / filename |
@@ -334,7 +334,7 @@ Archived, or no updates for two years. They may not work any more.
 |---|---|--:|---|
 | [ReadAllNotificationsButton](https://betterdiscord.app/plugin?id=94) | BetterDiscord | 1.5M | Adds a Clear Button to the Server List and the Mentions Popout |
 | [NotificationSounds](https://betterdiscord.app/plugin?id=88) | BetterDiscord | 537k | Allows you to replace the native Sounds with custom Sounds |
-| [QuickMention](https://betterdiscord.app/plugin?id=93) | BetterDiscord | 355k | Adds a Mention Button to the Message Options Bar |
+| [QuickMention](https://betterdiscord.app/plugin?id=93) | BetterDiscord | 356k | Adds a Mention Button to the Message Options Bar |
 | [RemovedConnectionAlerts](https://betterdiscord.app/plugin?id=859) | BetterDiscord | 33k | Keep track which friends and servers remove you (original concept by Metalloriff) |
 | [VoiceEvents](https://betterdiscord.app/plugin?id=182) | BetterDiscord | 16k | Adds TTS Event Notifications to your selected Voice Channel. TeamSpeak feeling. |
 | [PingNotification](https://betterdiscord.app/plugin?id=1141) | BetterDiscord | 16k | Show in-app notifications for anything you would hear a ping for. |
@@ -419,8 +419,8 @@ Archived, or no updates for two years. They may not work any more.
 | [SendStickersAsLinks](https://betterdiscord.app/plugin?id=882) | BetterDiscord | 63k | Enables you to send custom Stickers as links, (custom stickers as in the ones that are added by servers, not… |
 | [EmoteReplacer](https://betterdiscord.app/plugin?id=132) | BetterDiscord | 54k | Check for known emote names and replace them with an embedded image of the emote. Also supports modifiers… |
 | [StickerEmojiPreview](https://betterdiscord.app/plugin?id=807) | BetterDiscord | 22k | Adds a zoomed preview to those tiny Stickers and Emojis |
-| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5685 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
-| [ExpressionCloner](https://betterdiscord.app/plugin?id=1590) | BetterDiscord | 2836 | Allows you to clone Emotes and Stickers. Port of  Vencord/plugins/expressionCloner… |
+| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5686 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
+| [ExpressionCloner](https://betterdiscord.app/plugin?id=1590) | BetterDiscord | 2837 | Allows you to clone Emotes and Stickers. Port of  Vencord/plugins/expressionCloner… |
 | [BetterGifPicker](https://vencord.dev/plugins/BetterGifPicker) | Vencord | built in | Makes the gif picker open the favourite category by default |
 | [FavoriteEmojiFirst](https://vencord.dev/plugins/FavoriteEmojiFirst) | Vencord | built in | Puts your favorite emoji first in the emoji autocomplete. |
 | [MoreQuickReactions](https://vencord.dev/plugins/MoreQuickReactions) | Vencord | built in | Increases the number of reactions available in the Quick React hover menu |
