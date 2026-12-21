@@ -4,11 +4,17 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# One update at a time: a second run waits for the first instead of racing it to push.
+concurrency:
+  group: update-catalog
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main
       - run: python3 -m unittest discover tests
       - run: python3 scripts/build.py
         env:
@@ -17,4 +23,7 @@ jobs:
           git config user.name "mak74ik"
           git config user.email "76132379+mak74ik@users.noreply.github.com"
           git add README.md README.ru.md docs/catalog.json
-          git diff --cached --quiet || (git commit -m "Update catalog" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Update catalog"
+          # If main moved during the build, replay this commit on top; the fresh list wins inside the generated files.
+          git push || { git pull --rebase -X theirs origin main && git push; }
