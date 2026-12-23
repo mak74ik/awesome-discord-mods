@@ -27,23 +27,23 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Vencord](https://github.com/Vendicated/Vencord) | 14866 | Windows, macOS, Linux, Web | Плагины уже встроены и включаются в настройках. Понимает темы BetterDiscord. |
-| [BetterDiscord](https://github.com/BetterDiscord/BetterDiscord) | 9373 | Windows, macOS, Linux | Свой магазин плагинов и тем, ставятся по одному. |
-| [Aliucord](https://github.com/Aliucord/Aliucord) | 4961 | Android | Мод для Android-приложения Discord, с плагинами. |
-| [OpenAsar](https://github.com/GooseMod/OpenAsar) | 3036 | Windows, macOS, Linux | Открытая замена части официального приложения (app.asar). |
-| [Equicord](https://github.com/Equicord/Equicord) | 1968 | Windows, macOS, Linux, Web | Форк Vencord с более широким набором плагинов. |
-| [Sunbird](https://github.com/sunbird-tools/sunbird) | 1787 | Windows, macOS, Linux, Android, iOS | Плагины и темы для Phoenix, нового нативного клиента Discord. |
-| [Revenge](https://github.com/revenge-mod/revenge-bundle) | 1752 | Android | Продолжение Bunny на Android: плагины, темы и шрифты. |
+| [Vencord](https://github.com/Vendicated/Vencord) | 14870 | Windows, macOS, Linux, Web | Плагины уже встроены и включаются в настройках. Понимает темы BetterDiscord. |
+| [BetterDiscord](https://github.com/BetterDiscord/BetterDiscord) | 9374 | Windows, macOS, Linux | Свой магазин плагинов и тем, ставятся по одному. |
+| [Aliucord](https://github.com/Aliucord/Aliucord) | 4962 | Android | Мод для Android-приложения Discord, с плагинами. |
+| [OpenAsar](https://github.com/GooseMod/OpenAsar) | 3035 | Windows, macOS, Linux | Открытая замена части официального приложения (app.asar). |
+| [Equicord](https://github.com/Equicord/Equicord) | 1972 | Windows, macOS, Linux, Web | Форк Vencord с более широким набором плагинов. |
+| [Sunbird](https://github.com/sunbird-tools/sunbird) | 1806 | Windows, macOS, Linux, Android, iOS | Плагины и темы для Phoenix, нового нативного клиента Discord. |
+| [Revenge](https://github.com/revenge-mod/revenge-bundle) | 1753 | Android | Продолжение Bunny на Android: плагины, темы и шрифты. |
 | [Kettu](https://github.com/C0C0B01/Kettu) | 679 | Android, iOS | Продолжение Bunny на Android и iOS. На Android работает с root и без него. |
 | [shelter](https://github.com/uwu/shelter) | 667 | Windows, macOS, Linux | Лёгкий мод со своими плагинами. |
 | [moonlight](https://github.com/moonlight-mod/moonlight) | 361 | Windows, macOS, Linux | Мод поменьше, построен вокруг расширений. |
-| [Valenced](https://github.com/Valenced/valenced) | 344 | Android, iOS | Плагины, темы, шрифты и иконки для мобильного приложения. |
-| [Endcord](https://github.com/Endcord/Endcord) | 300 | Windows, macOS, Linux, Web | Форк Vencord: добавляет плагины и темы в официальное приложение. |
+| [Valenced](https://github.com/Valenced/valenced) | 346 | Android, iOS | Плагины, темы, шрифты и иконки для мобильного приложения. |
+| [Endcord](https://github.com/Endcord/Endcord) | 303 | Windows, macOS, Linux, Web | Форк Vencord: добавляет плагины и темы в официальное приложение. |
 | [rain](https://github.com/ra1ncord/rain) | 236 | Android, iOS | Лёгкий мобильный мод, пока в бета-версии. |
 | [Unbound](https://github.com/marioparaschiv/unbound) | 195 | Android, iOS | Плагины, темы, шрифты и наборы иконок для официального мобильного приложения. |
 | [ShiggyCord](https://github.com/kmmiio99o/ShiggyCord) | 149 | Android, iOS | A Discord client based on Kettu! |
-| [Endcord Mobile](https://github.com/Endcord/endcord-mobile) | 82 | Android, iOS | Endcord’s mobile client mod for Discord, with plugins and themes. |
-| [PhoeCord](https://github.com/Nanda070/phoecord) | 77 | Windows, macOS, Linux | Загрузчик модов для Phoenix с плагинами по образцу Vencord. |
+| [PhoeCord](https://github.com/Nanda070/phoecord) | 83 | Windows, macOS, Linux | Загрузчик модов для Phoenix с плагинами по образцу Vencord. |
+| [Endcord Mobile](https://github.com/Endcord/endcord-mobile) | 83 | Android, iOS | Endcord’s mobile client mod for Discord, with plugins and themes. |
 | [wintry](https://github.com/amsryq/wintry) | 50 | Android, iOS | An (experimental) Discord mod built with simplicity and a seamless experience in mind. |
 | [VencordPlus](https://github.com/StupidityDB/VencordPlus) | 41 | Windows, macOS, Linux | The best Discord client mod |
 | [Voxi](https://github.com/ApexTeamPL/voxi-bundle) | 37 | Android, iOS | The cattiest Discord client now for phones! A fork of Revenge Classic. |
@@ -54,37 +54,37 @@
 
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
-| [Vesktop](https://github.com/Vencord/Vesktop) | 8727 | Windows, macOS, Linux | Отдельное приложение Discord с Vencord внутри и лучшей поддержкой Linux. |
+| [Vesktop](https://github.com/Vencord/Vesktop) | 8726 | Windows, macOS, Linux | Отдельное приложение Discord с Vencord внутри и лучшей поддержкой Linux. |
 | [discordo](https://github.com/ayn2op/discordo) | 5928 | Windows, macOS, Linux | Discord прямо в терминале. ⚠️ |
-| [Legcord](https://github.com/Legcord/Legcord) | 3527 | Windows, macOS, Linux | Лёгкий клиент с темами и плагинами. |
+| [Legcord](https://github.com/Legcord/Legcord) | 3528 | Windows, macOS, Linux | Лёгкий клиент с темами и плагинами. |
 | [Dorion](https://github.com/SpikeHD/Dorion) | 2827 | Windows, macOS, Linux | Маленький клиент с быстрым запуском, темами и плагинами. |
 | [Swiftcord](https://github.com/SwiftcordApp/Swiftcord) | 2754 | macOS, iOS | Нативный клиент на SwiftUI для Mac и iPad. ⚠️ |
-| [Serein](https://github.com/ViceVerse-cz/Serein) | 2478 | Windows, macOS, Linux | Лёгкий нативный клиент на Rust. ⚠️ |
+| [Serein](https://github.com/ViceVerse-cz/Serein) | 2486 | Windows, macOS, Linux | Лёгкий нативный клиент на Rust. ⚠️ |
 | [WebCord](https://github.com/SpacingBat3/WebCord) | 2455 | Windows, macOS, Linux | Клиент на Electron, который не использует Discord API. |
 | [Discord Messenger](https://github.com/DiscordMessenger/dm) | 2323 | Windows | Работает на старых версиях Windows, вплоть до Windows 2000. ⚠️ |
 | [Abaddon](https://github.com/uowuo/abaddon) | 2230 | Windows, macOS, Linux | Нативный клиент на C++ и GTK с голосовой связью. ⚠️ |
-| [Dissent](https://github.com/diamondburned/dissent) | 1884 | Linux, Windows | Небольшой клиент на GTK4 для Linux, раньше назывался gtkcord4. ⚠️ |
-| [Concord](https://github.com/chojs23/concord) | 1745 | Windows, macOS, Linux | Клиент для терминала на Rust, умеет воспроизводить голос. ⚠️ |
-| [DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) | 1517 | Windows, macOS, Linux | A patched version of Discord, with bot login & Vencord support |
-| [RustCord](https://github.com/VRonGitHub/RustCord) | 1268 | Windows, macOS, Linux | Нативный клиент на Rust, похож на Discord, но без браузерного движка. ⚠️ |
-| [Donacord](https://github.com/donacord/donacord) | 1059 | Windows, macOS, Linux | Клиент для терминала на Python со своими расширениями. ⚠️ |
+| [Dissent](https://github.com/diamondburned/dissent) | 1885 | Linux, Windows | Небольшой клиент на GTK4 для Linux, раньше назывался gtkcord4. ⚠️ |
+| [Concord](https://github.com/chojs23/concord) | 1744 | Windows, macOS, Linux | Клиент для терминала на Rust, умеет воспроизводить голос. ⚠️ |
+| [DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) | 1518 | Windows, macOS, Linux | A patched version of Discord, with bot login & Vencord support |
+| [RustCord](https://github.com/VRonGitHub/RustCord) | 1303 | Windows, macOS, Linux | Нативный клиент на Rust, похож на Discord, но без браузерного движка. ⚠️ |
+| [Donacord](https://github.com/donacord/donacord) | 1060 | Windows, macOS, Linux | Клиент для терминала на Python со своими расширениями. ⚠️ |
 | [GoofCord](https://github.com/Milkshiift/GoofCord) | 1026 | Windows, macOS, Linux | Гибко настраиваемый клиент с упором на приватность. |
-| [Equibop](https://github.com/Equicord/Equibop) | 850 | Windows, macOS, Linux | Форк Vesktop, в котором уже стоит Equicord. |
+| [Equibop](https://github.com/Equicord/Equibop) | 851 | Windows, macOS, Linux | Форк Vesktop, в котором уже стоит Equicord. |
 | [Vendroid](https://github.com/Vencord/Vendroid) | 811 | Android | Vencord Android app |
-| [Yapfast](https://github.com/yapfast/yapfast) | 601 | Windows, Linux | Нативный клиент с малым расходом памяти, голосом, видео и показом экрана. ⚠️ |
+| [Yapfast](https://github.com/yapfast/yapfast) | 607 | Windows, Linux | Нативный клиент с малым расходом памяти, голосом, видео и показом экрана. ⚠️ |
 | [Discord Lite](https://github.com/dosdude1/discord-lite) | 565 | macOS | An ultra-lightweight native Discord client for vintage and modern Mac OS ⚠️ |
 | [discord-j2me](https://github.com/gtrxAC/discord-j2me) | 455 | Other |  OLD  Discord client for Java ME (MIDP 1.0 & 2.0) devices ⚠️ |
 | [purple-discord](https://github.com/EionRobb/purple-discord) | 438 | Windows, Linux | Плагин, который подключает Pidgin к Discord. ⚠️ |
 | [Unicord](https://github.com/UnicordDev/Unicord) | 415 | Windows | Нативный клиент для Windows 10 и Windows 10 Mobile. ⚠️ |
-| [Paicord](https://github.com/llsc12/Paicord) | 357 | macOS, iOS | Нативный клиент на Swift, ещё в разработке. ⚠️ |
+| [Paicord](https://github.com/llsc12/Paicord) | 358 | macOS, iOS | Нативный клиент на Swift, ещё в разработке. ⚠️ |
 | [larperCord](https://github.com/RshaCuDeVidro/larperCord) | 328 | Windows | A native Discord client of about 100~ MB RAM, whose entire interface is a theme file. ⚠️ |
-| [gravecord](https://github.com/LoreanXavier/gravecord) | 264 | Windows | Нативный клиент на Rust со встроенными плагинами Vencord и Equicord. ⚠️ |
-| [Acheron](https://github.com/ouwou/acheron) | 227 | Windows, macOS, Linux | Клиент на C++ и Qt с голосом, вкладками и несколькими аккаунтами. ⚠️ |
+| [gravecord](https://github.com/LoreanXavier/gravecord) | 268 | Windows | Нативный клиент на Rust со встроенными плагинами Vencord и Equicord. ⚠️ |
+| [Acheron](https://github.com/ouwou/acheron) | 228 | Windows, macOS, Linux | Клиент на C++ и Qt с голосом, вкладками и несколькими аккаунтами. ⚠️ |
 | [Datcord](https://github.com/gamingdoom/datcord) | 193 | Windows, macOS, Linux | Клиент с упором на приватность, на основе Firefox вместо Chromium. |
-| [Lampcord](https://github.com/l6t9/Lampcord) | 190 | Windows, macOS, Linux, Android, iOS | Клиент в стиле Material 3 для телефонов и компьютера, в бета-версии. ⚠️ |
-| [scope](https://github.com/scopeclient/scope) | 189 | Windows, macOS, Linux | discord client for power users ⚠️ |
+| [Lampcord](https://github.com/l6t9/Lampcord) | 193 | Windows, macOS, Linux, Android, iOS | Клиент в стиле Material 3 для телефонов и компьютера, в бета-версии. ⚠️ |
+| [scope](https://github.com/scopeclient/scope) | 190 | Windows, macOS, Linux | discord client for power users ⚠️ |
+| [project-phoenix](https://github.com/RoxasYTB/project-phoenix) | 186 | Windows, macOS, Linux | Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with… ⚠️ 🤖 |
 | [SakuraCord](https://github.com/SakuraCordApp/SakuraCord) | 185 | macOS | Нативный клиент на SwiftUI для macOS. ⚠️ |
-| [project-phoenix](https://github.com/RoxasYTB/project-phoenix) | 181 | Windows, macOS, Linux | Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with… ⚠️ 🤖 |
 | [discord-PWA](https://github.com/NeverDecaf/discord-PWA) | 179 | Web | Открывает веб-версию Discord в отдельном окне через браузер на Chromium. |
 | [naticord](https://github.com/Naticord/naticord) | 172 | Windows | Naticord is a Discord client focused on bringing the best experience possible natively. ⚠️ |
 | [Qtcord](https://github.com/mak448a/Qtcord) | 166 | Windows, macOS, Linux | Лёгкий клиент на Python и Qt. ⚠️ |
@@ -102,22 +102,22 @@
 | [DiscordBSD](https://github.com/SrWither/DiscordBSD) | 59 | Other | an attempt at a native discord client for FreeBSD |
 | [Talk32](https://github.com/DoaJCBlogger/Talk32) | 57 | Windows | A lightweight unofficial Discord client ⚠️ |
 | [Kori (Discord4KaiOS)](https://github.com/cyan-2048/Discord4KaiOS) | 54 | Other | Unofficial Discord Client for KaiOS made using SolidJS ⚠️ |
-| [MaiCord](https://github.com/maj113/MaiCord) | 52 | Windows, Linux, Android | Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++… ⚠️ |
+| [MaiCord](https://github.com/maj113/MaiCord) | 51 | Windows, Linux, Android | Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++… ⚠️ |
 | [discord-wap](https://github.com/gtrxAC/discord-wap) | 50 | Other, Web | Discord client for old mobile browsers with Wireless Application Protocol 1.x support ⚠️ |
 | [dcord](https://github.com/abhi245y/dcord) | 46 | Consoles | Native Unofficial Discord client for Jailbroken PS5 ⚠️ |
 | [Purplecord](https://github.com/DiscordMessenger/Purplecord) | 42 | iOS | iOS 3 Discord client based on Discord Messenger. ⚠️ |
 | [molly-terminal](https://github.com/ploglabs/molly-terminal) | 40 | macOS, Linux | Terminal-native realtime chat client for Discord with keyboard shortcuts, slash commands, and a clean TUI ⚠️ |
+| [Endcord Desktop](https://github.com/Endcord/EndcordDesktop) | 32 | Windows, macOS, Linux | Endcord’s own lightweight desktop app for Discord. |
 | [Cressida](https://github.com/Ly-sec/Cressida) | 32 | Linux | A native discord client, written in C++ ⚠️ |
-| [Endcord Desktop](https://github.com/Endcord/EndcordDesktop) | 31 | Windows, macOS, Linux | Endcord’s own lightweight desktop app for Discord. |
-| [Discofi](https://github.com/gtrxAC/Discofi) | 30 | Other | Discord client for legacy Java devices (Nokia/Sony Ericsson J2ME version) ⚠️ |
+| [Discofi](https://github.com/gtrxAC/Discofi) | 31 | Other | Discord client for legacy Java devices (Nokia/Sony Ericsson J2ME version) ⚠️ |
 | [EveryDiscord](https://github.com/gaouservbf/EveryDiscord) | 28 | Windows | Simple, Fast, Reliable and Native way to use Discord on Windows XP ⚠️ |
 | [oxidecord](https://github.com/s1099/oxidecord) | 27 | Windows, macOS, Linux | Blazing-fast native discord client built with gpui ⚠️ |
 | [Discofi for Android](https://github.com/gtrxAC/Discofi-Android) | 25 | Android | Discord client for legacy Java devices (Android version) ⚠️ |
 | [Cordless (PS Vita)](https://github.com/Brendonm17/Cordless) | 25 | Consoles | Unofficial Discord Client for PS Vita ⚠️ |
 | [vimcord](https://github.com/YetAnotherMechanicusEnjoyer/vimcord) | 21 | Linux | A Terminal UI Discord Client in Rust ⚠️ |
 | [kind](https://github.com/txtsd/kind) | 16 | Windows, macOS, Linux | kind is a native cross-platform Discord client written in C++ and Qt from scratch ⚠️ |
+| [diskcord](https://github.com/kolejker/diskcord) | 14 | Web | web discord client for old devices ⚠️ |
 | [Updated-Aerochat](https://github.com/Maxokie/Updated-Aerochat) | 13 | Windows | Native rewrite of Aerochat, a WLM 09 themed Discord client ⚠️ |
-| [diskcord](https://github.com/kolejker/diskcord) | 13 | Web | web discord client for old devices ⚠️ |
 | [Sailcord](https://github.com/roundedrectangle/SailDiscord) | 12 | Other | A SailfishOS Discord client ⚠️ |
 | [IMDiscord](https://github.com/hiddenFSBuser/IMDiscord) | 11 | Windows | Кастомный дискорд клиент ⚠️ |
 | [Fshcord](https://github.com/fsh-org/Fshcord) | 3 | Web | Open and light-weight alternative discord client. ⚠️ |
@@ -128,7 +128,7 @@
 | Название | Звёзды | Платформы | Описание |
 |---|--:|---|---|
 | [BetterDiscord Installer](https://github.com/BetterDiscord/Installer) | 1821 | Windows, macOS, Linux | A simple standalone program which automates the installation, removal and maintenance of BetterDiscord. |
-| [Revenge Manager](https://github.com/revenge-mod/revenge-manager) | 765 | Android | 🤖 Application to use Revenge on Android |
+| [Revenge Manager](https://github.com/revenge-mod/revenge-manager) | 766 | Android | 🤖 Application to use Revenge on Android |
 | [Aliucord Manager](https://github.com/Aliucord/Manager) | 746 | Android | The new way to install Aliucord – in a user-friendly way |
 | [Vencord Installer](https://github.com/Vencord/Installer) | 636 | Windows, macOS, Linux | A cross platform gui/cli app for installing Vencord |
 | [nixcord](https://github.com/4evy/nixcord) | 404 | Linux, macOS | One Nix config for all of your Discord clients, mods, plugins, and themes. |
@@ -260,7 +260,7 @@
 | [Dark+](https://betterdiscord.app/theme?id=412) | BetterDiscord, Vencord | 988k | Highly customized dark and purple theme |
 | [Translucence](https://betterdiscord.app/theme?id=156) | BetterDiscord, Vencord | 929k | A translucent/frosted glass Discord theme |
 | [BasicBackground](https://betterdiscord.app/theme?id=45) | BetterDiscord, Vencord | 742k | Allows you to use a Background Image without greatly altering the basic Layout of Discord |
-| [DiscordNight](https://betterdiscord.app/theme?id=155) | BetterDiscord, Vencord | 632k | A dark and compact theme |
+| [DiscordNight](https://betterdiscord.app/theme?id=155) | BetterDiscord, Vencord | 633k | A dark and compact theme |
 | [AMOLED-Cord](https://betterdiscord.app/theme?id=144) | BetterDiscord, Vencord | 562k | A theme that's nice on your eyes.. lights out baby! |
 | [Spotify Discord](https://betterdiscord.app/theme?id=112) | BetterDiscord, Vencord | 539k | Combine Discord and Spotify into one |
 | [midnight](https://betterdiscord.app/theme?id=507) | BetterDiscord, Vencord | 520k | a dark, customizable discord theme. |
@@ -305,7 +305,7 @@
 
 | Название | Для | Загрузки | Описание |
 |---|---|--:|---|
-| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5722 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
+| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5732 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
 | [AlwaysExpandRoles](https://vencord.dev/plugins/AlwaysExpandRoles) | Vencord | встроен | Always expands the role list in profile popouts |
 | [AlwaysAnimate](https://vencord.dev/plugins/AlwaysAnimate) | Vencord | встроен | Animates anything that can be animated |
 | [BetterGifAltText](https://vencord.dev/plugins/BetterGifAltText) | Vencord | встроен | Change GIF alt text from simply being 'GIF' to containing the gif tags / filename |
@@ -321,7 +321,7 @@
 | [BetterMediaPlayer](https://betterdiscord.app/plugin?id=377) | BetterDiscord | 149k | Adds more functionality to the media player in discord. |
 | [BetterImageViewer](https://betterdiscord.app/plugin?id=1075) | BetterDiscord | 62k | Better image viewer |
 | [ZipPreview](https://betterdiscord.app/plugin?id=1185) | BetterDiscord | 16k | Lets you see inside zip files, and download individual files, without ever downloading/extracting the zip |
-| [FileNameRandomization](https://betterdiscord.app/plugin?id=1077) | BetterDiscord | 4947 | Randomizes uploaded file names for enhanced privacy and organization. Users can opt for a unique random… |
+| [FileNameRandomization](https://betterdiscord.app/plugin?id=1077) | BetterDiscord | 4955 | Randomizes uploaded file names for enhanced privacy and organization. Users can opt for a unique random… |
 | [AlwaysTrust](https://vencord.dev/plugins/AlwaysTrust) | Vencord | встроен | Removes the annoying untrusted domain and suspicious file popup |
 | [BetterGifAltText](https://vencord.dev/plugins/BetterGifAltText) | Vencord | встроен | Change GIF alt text from simply being 'GIF' to containing the gif tags / filename |
 | [GifPaste](https://vencord.dev/plugins/GifPaste) | Vencord | встроен | Makes picking a gif in the gif picker insert a link into the chatbox instead of instantly sending it |
@@ -371,8 +371,8 @@
 | [DoNotTrack](https://betterdiscord.app/plugin?id=186) | BetterDiscord | 430k | Stops Discord from tracking everything you do like Sentry and Analytics. |
 | [PasscodeLock](https://betterdiscord.app/plugin?id=671) | BetterDiscord | 170k | Protect your Discord with a passcode. |
 | [MessageScanAI](https://betterdiscord.app/plugin?id=1130) | BetterDiscord | 17k | Adds a button to scan messages for phishing/scams with AI |
-| [FileNameRandomization](https://betterdiscord.app/plugin?id=1077) | BetterDiscord | 4947 | Randomizes uploaded file names for enhanced privacy and organization. Users can opt for a unique random… |
-| [LinkCleaner](https://betterdiscord.app/plugin?id=1532) | BetterDiscord | 2528 | Clean URLs automatically every time you send a message |
+| [FileNameRandomization](https://betterdiscord.app/plugin?id=1077) | BetterDiscord | 4955 | Randomizes uploaded file names for enhanced privacy and organization. Users can opt for a unique random… |
+| [LinkCleaner](https://betterdiscord.app/plugin?id=1532) | BetterDiscord | 2538 | Clean URLs automatically every time you send a message |
 | [BlurNSFW](https://vencord.dev/plugins/BlurNSFW) | Vencord | встроен | Blur attachments in NSFW channels until hovered |
 | [ClearURLs](https://vencord.dev/plugins/ClearURLs) | Vencord | встроен | Automatically removes tracking elements from URLs you send |
 | [StreamerModeOnStream](https://vencord.dev/plugins/StreamerModeOnStream) | Vencord | встроен | Automatically enables streamer mode when you start streaming in Discord |
@@ -402,7 +402,7 @@
 |---|---|--:|---|
 | [BetterVolume](https://betterdiscord.app/plugin?id=184) | BetterDiscord | 1.3M | Set user volume values manually instead of using a slider. Allows setting volumes higher than 200%. |
 | [PermissionsViewer](https://betterdiscord.app/plugin?id=29) | BetterDiscord | 684k | Allows you to view all the permissions for users, servers, and channels! |
-| [ShowBadgesInChat](https://betterdiscord.app/plugin?id=60) | BetterDiscord | 540k | Displays Badges (Nitro, Hypesquad, etc...) in the Chat/MemberList/DMList |
+| [ShowBadgesInChat](https://betterdiscord.app/plugin?id=60) | BetterDiscord | 541k | Displays Badges (Nitro, Hypesquad, etc...) in the Chat/MemberList/DMList |
 | [FriendNotifications](https://betterdiscord.app/plugin?id=86) | BetterDiscord | 475k | Shows a Notification when a Friend or a User, you choose to observe, changes their Status |
 | [BetterFriendList](https://betterdiscord.app/plugin?id=61) | BetterDiscord | 440k | Adds extra Controls to the Friends Page, for example sort by Name/Status, Search and Amount Numbers, new Tabs |
 | [ShowConnections](https://betterdiscord.app/plugin?id=291) | BetterDiscord | 429k | Shows the connected Accounts of a User in the UserPopout |
@@ -420,8 +420,8 @@
 | [SendStickersAsLinks](https://betterdiscord.app/plugin?id=882) | BetterDiscord | 63k | Enables you to send custom Stickers as links, (custom stickers as in the ones that are added by servers, not… |
 | [EmoteReplacer](https://betterdiscord.app/plugin?id=132) | BetterDiscord | 54k | Check for known emote names and replace them with an embedded image of the emote. Also supports modifiers… |
 | [StickerEmojiPreview](https://betterdiscord.app/plugin?id=807) | BetterDiscord | 22k | Adds a zoomed preview to those tiny Stickers and Emojis |
-| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5722 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
-| [ExpressionCloner](https://betterdiscord.app/plugin?id=1590) | BetterDiscord | 2860 | Allows you to clone Emotes and Stickers. Port of  Vencord/plugins/expressionCloner… |
+| [AutoAnimate](https://betterdiscord.app/plugin?id=1469) | BetterDiscord | 5732 | Forces hover-only animations to play automatically when an animated asset is already available (avatars,… |
+| [ExpressionCloner](https://betterdiscord.app/plugin?id=1590) | BetterDiscord | 2872 | Allows you to clone Emotes and Stickers. Port of  Vencord/plugins/expressionCloner… |
 | [BetterGifPicker](https://vencord.dev/plugins/BetterGifPicker) | Vencord | встроен | Makes the gif picker open the favourite category by default |
 | [FavoriteEmojiFirst](https://vencord.dev/plugins/FavoriteEmojiFirst) | Vencord | встроен | Puts your favorite emoji first in the emoji autocomplete. |
 | [MoreQuickReactions](https://vencord.dev/plugins/MoreQuickReactions) | Vencord | встроен | Increases the number of reactions available in the Quick React hover menu |
@@ -451,8 +451,8 @@
 | Название | Для | Загрузки | Описание |
 |---|---|--:|---|
 | [BDFDB](https://betterdiscord.app/plugin?id=59) | BetterDiscord | 422k | Required Library for DevilBro's Plugins |
-| [enhancecodeblocks](https://betterdiscord.app/plugin?id=878) | BetterDiscord | 8357 | Enhances Discords Codeblocks & Text File Attachments |
-| [ColorTooltips](https://betterdiscord.app/plugin?id=1669) | BetterDiscord | 354 | A remaster of Pu's ColorTooltips plugin, allowing you to do color conversions in chat |
+| [enhancecodeblocks](https://betterdiscord.app/plugin?id=878) | BetterDiscord | 8363 | Enhances Discords Codeblocks & Text File Attachments |
+| [ColorTooltips](https://betterdiscord.app/plugin?id=1669) | BetterDiscord | 359 | A remaster of Pu's ColorTooltips plugin, allowing you to do color conversions in chat |
 | [ConsoleShortcuts](https://vencord.dev/plugins/ConsoleShortcuts) | Vencord | встроен | Adds shorter Aliases for many things on the window. Run `shortcutList` for a list. |
 | [CrashHandler](https://vencord.dev/plugins/CrashHandler) | Vencord | встроен | Utility plugin for handling and possibly recovering from crashes without a restart |
 | [F8Break](https://vencord.dev/plugins/F8Break) | Vencord | встроен | Pause the client when you press F8 with DevTools (+ breakpoints) open. |
